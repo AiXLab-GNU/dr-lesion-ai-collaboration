@@ -1,0 +1,32 @@
+# E122 amendment 13 (decision 60_lesion_model_data_efficiency_amendment, 2026-12-08): fixed before computation.
+# Post-hoc exploratory (planned after the amendment-9 learning curve); FGADR test images were already opened.
+run_id: fgadr_data_efficiency_v13
+row_level_dir: work/e122_fgadr
+split: measurer_v08_split/fgadr_split.csv            # train 1290, validation 275, test 277
+train_sizes: [25, 50, 100, 200, 300, 600, 1290]
+draws: {count: 10, sampler: train_test_split_stratified_by_grade, random_state: 20261209_plus_r}   # r = 0..9; 1290 = full set once
+validation: full_275_all_sizes
+models:
+  L1_expert_marks: {features: "gt 6 lesions x [count_per_million_fov, area_fraction_fov]", transform: log1p_area_x1e4}
+  L2_checklist: {features: gt 6 lesions presence (count > 0)}
+  L3_uae_measurer: {features: "measurer v08 6 lesions x [count_per_million_fov, area_fraction_fov]", transform: log1p_area_x1e4}
+  AI: {init: "E049 universal checkpoint (sha256 locked)", recipe: amendment 9 fine-tune, seed: 20261204, runs: "10 draws x sizes <= 600", full: amendment-9 seeds 20261204-20261206, n0: 3-set AI}
+lesion_classifier:
+  candidates: {LR_C: [0.01, 0.1, 1, 10], HGB_learning_rate: [0.03, 0.1], HGB_max_depth: [2, 3, null], HGB_max_iter: 300}
+  selection: validation_qwk_argmax
+metrics: [qwk, referable_auroc, any_dr_auroc]       # test 277
+summary: {per_size_model: [mean, p2.5, p97.5 over draws], paired: L1_minus_AI, bootstrap: 2000 test images on draw-mean probabilities, efficiency: smallest N with mean QWK >= 0.95 x full-data mean}
+external_secondary:
+  cohort: maples                                     # MAPLES-DR x Messidor-2, 162 images, cluster = messidor2 pair
+  cv: {StratifiedGroupKFold: 5, repeats: 10, random_state: r}
+  train_sizes: [25, 50, 100]
+  model: {LR_C: 0.1}                                 # fixed; no inner selection at small N
+  comparators: [3-set AI frozen, UAE-set lesion model (amendment 11, no refit)]
+predictions:
+  P1: L1 mean QWK at N=100 >= 0.95 x L1 full-data mean QWK
+  P2: N=100 L1 - AI QWK bootstrap CI lower > 0
+  P3: smallest N with AI mean QWK >= L1 mean QWK is >= 600
+  P4: descriptive, L2 efficiency N and N=100 QWK
+  P5: descriptive, L3 below AI at every N
+  P6: descriptive, external N=100 local L1 vs 3-set AI and UAE-set model
+compute: {image_ai: GPU (record CUDA_VISIBLE_DEVICES), tabular: CPU}

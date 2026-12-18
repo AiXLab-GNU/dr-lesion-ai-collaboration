@@ -1,0 +1,12 @@
+{
+ "status": "VPHE_HED_STYLE_TRAINED_TEST_UNOPENED",
+ "checkpoint_sha256": "bfb70ae560e54b798899dd129a7e06ded2ac343a04d582489629197ccbf10b23",
+ "history": "work/e122_fgadr/measurer_v08/microaneurysm/model_seed-20261203.history.json",
+ "final_train_loss": 0.7399675228831938,
+ "test_used_for_model_selection": false,
+ "target": "microaneurysm",
+ "seed": 20261203,
+ "minutes": 123.3,
+ "cuda_visible_devices": "2",
+ "gpu": "NVIDIA A100 80GB PCIe"
+}

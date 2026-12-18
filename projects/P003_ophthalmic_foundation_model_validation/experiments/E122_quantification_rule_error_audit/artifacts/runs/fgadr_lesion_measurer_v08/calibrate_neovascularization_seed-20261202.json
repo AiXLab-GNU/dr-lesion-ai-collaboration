@@ -1,0 +1,9 @@
+{
+ "target": "neovascularization",
+ "seed": 20261202,
+ "threshold": 0.9,
+ "pooled_pixel_dice": 0.12446392785571142,
+ "threshold_is_grid_boundary": false,
+ "validation_images": 275,
+ "checkpoint_sha256": "8f56ba8c1466f78116e7874b5fffc8ffcf50b3900549ef88145b1b17d9b5c305"
+}

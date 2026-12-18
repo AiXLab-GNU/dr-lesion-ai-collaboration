@@ -1,0 +1,13 @@
+{
+ "config_sha256": "272a8d61ff00c7c0618d3d1af34f4ea6ff56191ece4713ff9b5bd673b09f36b2",
+ "P1_verdict": "not replicated",
+ "P1": [
+  -0.14613323681831802,
+  -0.2657443398183382,
+  -0.043477833595796975
+ ],
+ "P2_holds": true,
+ "P3_holds": false,
+ "P4_holds": false,
+ "bootstrap_note": "cluster bootstrap without requiring all grades in each resample"
+}

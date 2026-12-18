@@ -1,0 +1,67 @@
+{
+ "cuda_visible_devices": "2",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "images": 1842,
+ "seconds_pass1_ai_v02": 195,
+ "seconds_total": 713,
+ "torch": "2.13.0+cu130",
+ "e049_checkpoint_sha256": "dbe43d43468548180c6e2ca9c3a21ae022d2b7948fd79ab12611fd878888b08d",
+ "e049_cutpoints": [
+  0.724917542932831,
+  1.0574080986620622,
+  2.8132612615253723,
+  3.8397168121680396
+ ],
+ "segmenter_sha256_v02": {
+  "microaneurysm_109031": "eb81431f82dc15d44ac5113a7a6d24efcb68fb46228e32a97e1af4725e04f888",
+  "microaneurysm_109032": "b7a631407c9fd4e28b1e772ad20afa400edfc0cb5b0517d2c84987ea9c5f022e",
+  "hemorrhage_109031": "25dd42e6adf1d88471c2a1d16bcf563d94e55d7e92162b119fa676ff747be9ab",
+  "hemorrhage_109032": "e9a6bbe51b46f0bf894ef897fbcda39ca0b786b42918627cb9367092fdc232f5",
+  "hard_exudate_109031": "6df7304b9ef698707ea2a06c842f9fe4321ede9e0c4bad56474e1dd3e9de3b0a",
+  "hard_exudate_109032": "1b1775b9ab4e967d1170825df59c0a062659765c19d33ea54c6195a2f7f661cd"
+ },
+ "segmenter_sha256_v03": {
+  "microaneurysm_109031": "eb81431f82dc15d44ac5113a7a6d24efcb68fb46228e32a97e1af4725e04f888",
+  "microaneurysm_109032": "b7a631407c9fd4e28b1e772ad20afa400edfc0cb5b0517d2c84987ea9c5f022e",
+  "hemorrhage_109031": "25dd42e6adf1d88471c2a1d16bcf563d94e55d7e92162b119fa676ff747be9ab",
+  "hemorrhage_109032": "e9a6bbe51b46f0bf894ef897fbcda39ca0b786b42918627cb9367092fdc232f5",
+  "hard_exudate_109031": "6df7304b9ef698707ea2a06c842f9fe4321ede9e0c4bad56474e1dd3e9de3b0a",
+  "hard_exudate_109032": "1b1775b9ab4e967d1170825df59c0a062659765c19d33ea54c6195a2f7f661cd",
+  "cotton_wool_spot_109031": "ff609471b5379578c264d026294a1dd78d027dac20b5a160b493650284ea194a",
+  "cotton_wool_spot_109032": "581a151083c557ce12cd6af018438ae5c836a6605cef004f3002a915a5925aa9"
+ },
+ "v03_selected_cells": {
+  "microaneurysm": [
+   "099",
+   "filt"
+  ],
+  "hemorrhage": [
+   "099",
+   "filt"
+  ],
+  "hard_exudate": [
+   "099",
+   "filt"
+  ],
+  "cotton_wool_spot": [
+   "095",
+   "filt"
+  ]
+ },
+ "v03_disc_found_fraction": 0.8675352877307275,
+ "predicted_grade_counts": {
+  "0": 117,
+  "1": 129,
+  "2": 773,
+  "3": 794,
+  "4": 29
+ },
+ "gt_presence_fraction": {
+  "gt_microaneurysm": 0.7730727470141151,
+  "gt_hemorrhage": 0.7904451682953312,
+  "gt_hard_exudate": 0.6943539630836048,
+  "gt_soft_exudate": 0.34039087947882735,
+  "gt_irma": 0.08631921824104234,
+  "gt_neovascularization": 0.026601520086862108
+ }
+}

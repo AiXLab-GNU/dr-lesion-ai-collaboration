@@ -1,0 +1,61 @@
+{
+ "100": {
+  "lesion_model": {
+   "qwk": 0.7875530575802816,
+   "ref_auroc": 0.9646160962072157,
+   "anydr_auroc": 0.9946564885496183
+  },
+  "image_ai": {
+   "qwk": 0.6957951492514162,
+   "ref_auroc": 0.9135060129509712,
+   "anydr_auroc": 0.8732824427480915
+  },
+  "lesion_model_choice": "LR {'C': 10}"
+ },
+ "300": {
+  "lesion_model": {
+   "qwk": 0.8131804605453319,
+   "ref_auroc": 0.9676688251618872,
+   "anydr_auroc": 0.995674300254453
+  },
+  "image_ai": {
+   "qwk": 0.7615307138717428,
+   "ref_auroc": 0.9261794634597594,
+   "anydr_auroc": 0.8923664122137405
+  },
+  "lesion_model_choice": "LR {'C': 10}"
+ },
+ "600": {
+  "lesion_model": {
+   "qwk": 0.7607149976742641,
+   "ref_auroc": 0.9549028677150787,
+   "anydr_auroc": 0.9918575063613232
+  },
+  "image_ai": {
+   "qwk": 0.8285583725221395,
+   "ref_auroc": 0.9357076780758556,
+   "anydr_auroc": 0.9038167938931297
+  },
+  "lesion_model_choice": "HGB {'learning_rate': 0.1, 'max_depth': 3}"
+ },
+ "1290": {
+  "lesion_model": {
+   "qwk": 0.8067135561716922,
+   "ref_auroc": 0.9667437557816837,
+   "anydr_auroc": 0.994910941475827
+  },
+  "image_ai": {
+   "qwk": 0.8196181924118312,
+   "ref_auroc": 0.9325624421831636,
+   "anydr_auroc": 0.9231552162849872
+  },
+  "lesion_model_choice": "HGB {'learning_rate': 0.1, 'max_depth': 3}"
+ },
+ "0": {
+  "image_ai": {
+   "qwk": 0.696968385920455,
+   "ref_auroc": 0.9130434782608696,
+   "anydr_auroc": 0.8737913486005089
+  }
+ }
+}

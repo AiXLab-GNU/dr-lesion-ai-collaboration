@@ -1,0 +1,38 @@
+{
+ "accuracy": {
+  "role": "primary",
+  "selected": "K5",
+  "delta": 0.015340838797476164,
+  "ci": [
+   0.012027129307921283,
+   0.018934298182907032
+  ],
+  "supported": true,
+  "agreement_share": 0.9256464184090065,
+  "ai_accuracy_when_agree": 0.9907778668805133,
+  "ai_accuracy_when_disagree": 0.562396006655574,
+  "f_accuracy_when_disagree": 0.43760399334442596,
+  "changed_calls": 162,
+  "changed_correctly": 143,
+  "changed_to_positive": 0,
+  "changed_to_negative": 162
+ },
+ "balanced_accuracy": {
+  "role": "key_secondary",
+  "selected": "K5",
+  "delta": 0.014566210990962447,
+  "ci": [
+   0.0059904292099438065,
+   0.02143435312280242
+  ],
+  "supported": true,
+  "agreement_share": 0.7113695410120005,
+  "ai_accuracy_when_agree": 0.967304347826087,
+  "ai_accuracy_when_disagree": 0.7689669952850408,
+  "f_accuracy_when_disagree": 0.23103300471495927,
+  "changed_calls": 364,
+  "changed_correctly": 356,
+  "changed_to_positive": 0,
+  "changed_to_negative": 364
+ }
+}

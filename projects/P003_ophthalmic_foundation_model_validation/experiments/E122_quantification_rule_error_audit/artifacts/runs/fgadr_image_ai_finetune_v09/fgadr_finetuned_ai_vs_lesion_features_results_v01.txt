@@ -1,0 +1,18 @@
+                                    QWK  accuracy  referable AUROC  any-DR AUROC
+GT (6 lesions, count+area)        0.807     0.733            0.967         0.995
+v08 auto (6 lesions, count+area)  0.721     0.664            0.894         0.832
+Fine-tuned AI seed 20261204       0.820     0.711            0.933         0.923
+Fine-tuned AI seed 20261205       0.838     0.747            0.936         0.912
+Fine-tuned AI seed 20261206       0.827     0.729            0.934         0.916
+Fine-tuned AI (3-seed mean)       0.826     0.718            0.936         0.917
+Frozen AI (no FGADR training)     0.697     0.617            0.913         0.874
+note: frozen AI here uses argmax (earlier table used E049 cutpoints)
+Fine-tuned AI confusion (rows true 0..4):
+ [[ 7  7  1  0  0]
+ [ 6 17  8  0  1]
+ [ 1 24 62  2  1]
+ [ 1  1  5 86  4]
+ [ 0  0  1 15 27]]
+GT (6 lesions, count+area) - Fine-tuned AI (3-seed mean): QWK -0.019 (-0.103~+0.058) | acc +0.014 (-0.054~+0.087) | referable AUROC +0.031 (-0.000~+0.062) | any-DR AUROC +0.078 (+0.021~+0.153)
+v08 auto (6 lesions, count+area) - Fine-tuned AI (3-seed mean): QWK -0.105 (-0.177~-0.033) | acc -0.054 (-0.116~+0.004) | referable AUROC -0.042 (-0.078~-0.012) | any-DR AUROC -0.085 (-0.190~+0.019)
+Fine-tuned AI (3-seed mean) - Frozen AI (no FGADR training): QWK +0.129 (+0.062~+0.212) | acc +0.101 (+0.043~+0.159) | referable AUROC +0.023 (-0.006~+0.057) | any-DR AUROC +0.043 (+0.009~+0.085)

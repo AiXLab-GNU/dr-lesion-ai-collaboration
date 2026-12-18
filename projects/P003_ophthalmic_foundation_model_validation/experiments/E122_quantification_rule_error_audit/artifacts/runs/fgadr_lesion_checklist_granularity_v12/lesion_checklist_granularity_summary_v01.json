@@ -1,0 +1,50 @@
+{
+ "ai_qwk": 0.8259819601740583,
+ "ai_accuracy": 0.7184115523465704,
+ "c4_reproduces_amendment_9": 0.08109506799864974,
+ "count_bins": [
+  0,
+  "1-4",
+  "5-19",
+  ">=20"
+ ],
+ "bin_distribution_test": {
+  "microaneurysm": [
+   62,
+   100,
+   93,
+   22
+  ],
+  "hemorrhage": [
+   52,
+   79,
+   69,
+   77
+  ],
+  "hard_exudate": [
+   81,
+   69,
+   52,
+   75
+  ],
+  "soft_exudate": [
+   182,
+   71,
+   24,
+   0
+  ],
+  "irma": [
+   255,
+   19,
+   3,
+   0
+  ],
+  "neovascularization": [
+   271,
+   5,
+   1,
+   0
+  ]
+ },
+ "compute": "CPU"
+}

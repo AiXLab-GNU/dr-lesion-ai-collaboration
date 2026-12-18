@@ -1,0 +1,83 @@
+{
+ "which": "fgadr",
+ "images": 1842,
+ "seconds": 327,
+ "models": {
+  "microaneurysm_20261202": {
+   "threshold": 0.95,
+   "sha256": "311b53be3055d8cf5054ee1d4271aa5f646a8292eaedb735bc0e35f58fce2453"
+  },
+  "microaneurysm_20261203": {
+   "threshold": 0.95,
+   "sha256": "bfb70ae560e54b798899dd129a7e06ded2ac343a04d582489629197ccbf10b23"
+  },
+  "hemorrhage_20261202": {
+   "threshold": 0.9,
+   "sha256": "ceb570fc39875c081d520ae7d0bcc9d45fd2992171e41b95905401099bb14445"
+  },
+  "hemorrhage_20261203": {
+   "threshold": 0.95,
+   "sha256": "0091cf9c343564abc36ee0f9ddecfd78f42b56af56b070e23d92ecc982cbcc56"
+  },
+  "hard_exudate_20261202": {
+   "threshold": 0.9,
+   "sha256": "94277c9f303233d13ba46a32b23cd66e90cfbd8fe752bc6d89a3a2d4552920ce"
+  },
+  "hard_exudate_20261203": {
+   "threshold": 0.95,
+   "sha256": "f5057e6a32ce7fdaef8cc63dbbe4fa6fbadd7fe8162383cb11793a44075fed3f"
+  },
+  "soft_exudate_20261202": {
+   "threshold": 0.9,
+   "sha256": "f94a99ada5e7ff452f9a63bf4622607832b14daea5abbb2757e1d0044772e571"
+  },
+  "soft_exudate_20261203": {
+   "threshold": 0.95,
+   "sha256": "1d4142cb2a1cd757901e3f50f32cba69ecda0ea3aaf02fa73335b0bf748f9b70"
+  },
+  "irma_20261202": {
+   "threshold": 0.95,
+   "sha256": "e332b2bd3734c506dc94d00845ab99a103bc1b24225c2f26db8390cf37a3a8bf"
+  },
+  "irma_20261203": {
+   "threshold": 0.95,
+   "sha256": "34ce6f6204bb6d535a18eabc37e6e768c7ff9221c5cfb24f39d8b3442c012201"
+  },
+  "neovascularization_20261202": {
+   "threshold": 0.9,
+   "sha256": "8f56ba8c1466f78116e7874b5fffc8ffcf50b3900549ef88145b1b17d9b5c305"
+  },
+  "neovascularization_20261203": {
+   "threshold": 0.9,
+   "sha256": "bb8f0657c428de4e03270c1e3735640d699a993e2ee4dbeaad49f83bb9142be5"
+  }
+ },
+ "cuda_visible_devices": "4",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "pooled_dice": {
+  "test": {
+   "microaneurysm": 0.1290040959074905,
+   "hemorrhage": 0.5174451730940409,
+   "hard_exudate": 0.5246941614031652,
+   "soft_exudate": 0.355253776650886,
+   "irma": 0.043026084920457425,
+   "neovascularization": 0.054051405048257097
+  },
+  "train": {
+   "microaneurysm": 0.1498791297340854,
+   "hemorrhage": 0.5211659959762555,
+   "hard_exudate": 0.5141749169718262,
+   "soft_exudate": 0.36941288367780084,
+   "irma": 0.2550266105977223,
+   "neovascularization": 0.3225854564683869
+  },
+  "validation": {
+   "microaneurysm": 0.14656552174672097,
+   "hemorrhage": 0.512804466674726,
+   "hard_exudate": 0.5041332924065254,
+   "soft_exudate": 0.31910973175205604,
+   "irma": 0.08773343473484711,
+   "neovascularization": 0.09883664636068289
+  }
+ }
+}

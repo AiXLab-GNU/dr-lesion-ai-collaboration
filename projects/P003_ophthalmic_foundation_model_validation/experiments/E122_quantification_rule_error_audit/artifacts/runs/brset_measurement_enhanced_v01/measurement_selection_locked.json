@@ -1,0 +1,63 @@
+{
+ "amendment": "60_measurement_enhancement_step1_amendment_v01_ko.md",
+ "selection_rule": "max Youden J of count>0 on development half; ties to stricter",
+ "grid_file_sha256": "6ef2360451051d63c987795adc51ab636d165ce6a63e33c30561626732810b41",
+ "selected": {
+  "microaneurysm": {
+   "lesion": "microaneurysm",
+   "threshold": "099",
+   "filtering": "filt",
+   "youden_j": 0.006205691063258412,
+   "sensitivity": 0.9908088235294118,
+   "grade0_presence_rate": 0.9846031324661534,
+   "count_auroc": 0.711998864949484,
+   "rank": 7,
+   "v01_measurement": {
+    "youden_j": 0.0,
+    "grade0_presence_rate": 1.0,
+    "count_auroc": 0.8337152213885288
+   }
+  },
+  "hemorrhage": {
+   "lesion": "hemorrhage",
+   "threshold": "099",
+   "filtering": "filt",
+   "youden_j": 0.5411824338800946,
+   "sensitivity": 0.721030042918455,
+   "grade0_presence_rate": 0.17865675603928857,
+   "count_auroc": 0.7988483566719815,
+   "rank": 7,
+   "v01_measurement": {
+    "youden_j": 0.046198796118168906,
+    "grade0_presence_rate": 0.9516856915317229,
+    "count_auroc": 0.8533589385632355
+   }
+  },
+  "hard_exudate": {
+   "lesion": "hard_exudate",
+   "threshold": "099",
+   "filtering": "filt",
+   "youden_j": 0.4706906195097418,
+   "sensitivity": 0.8454935622317596,
+   "grade0_presence_rate": 0.37138306344571276,
+   "count_auroc": 0.8190086693925788,
+   "rank": 7,
+   "v01_measurement": {
+    "youden_j": 0.026755811357265014,
+    "grade0_presence_rate": 0.9714627024157154,
+    "count_auroc": 0.7874921910062946
+   }
+  },
+  "cotton_wool_spot": {
+   "lesion": "cotton_wool_spot",
+   "threshold": "095",
+   "filtering": "filt",
+   "youden_j": 0.47492439089849103,
+   "sensitivity": 0.6866952789699571,
+   "grade0_presence_rate": 0.20971595434032386,
+   "count_auroc": 0.777270443776373,
+   "rank": 3
+  }
+ },
+ "feature_file_sha256": "8947966281d2e697507b45b1cfb171ff6f27859ed842842bbb0b531cbbb820db"
+}

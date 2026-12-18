@@ -1,0 +1,80 @@
+{
+ "config": {
+  "run_id": "brset_clinical_record_only_combination_v05",
+  "base_config": "configs/brset_rule_error_audit_measurement_enhanced_locked.yaml",
+  "decision": "referable_icdr",
+  "features": {
+   "lesions": [],
+   "terms": [
+    "log1p_count",
+    "log1p_area_x1e4"
+   ],
+   "clinical_label_file": "resources/datasets/public_dr/brset/label_brset.csv"
+  },
+  "feature_model": "standardized_logistic_C1",
+  "oof": "patient_groupkfold_5_on_development",
+  "candidates": [
+   "K1",
+   "K3",
+   "K4",
+   "K5",
+   "K7"
+  ],
+  "reference": "K0",
+  "override_grid_percentiles": [
+   1,
+   99
+  ],
+  "primary": {
+   "metric": "accuracy",
+   "threshold_rule": "max_development_oof_accuracy"
+  },
+  "key_secondary": {
+   "metric": "balanced_accuracy",
+   "threshold_rule": "max_development_oof_balanced_accuracy"
+  },
+  "tie_break": "table_order",
+  "bootstrap": 2000,
+  "seed": 20261119
+ },
+ "selection": {
+  "accuracy": {
+   "selected": "K5",
+   "thresholds": {
+    "K0": 1.992990706115961,
+    "K1": 0.5354212365443896,
+    "K3": 0.34586456382087616,
+    "K4": 0.2966152342709194,
+    "K5_up": Infinity,
+    "K5_down": 0.022079678788918762
+   },
+   "development_oof": {
+    "K0": 0.9589007179995048,
+    "K1": 0.9459024511017579,
+    "K3": 0.9701658826442189,
+    "K4": 0.9590245110175786,
+    "K5": 0.9718989848972518,
+    "K7": 0.9692993315177024
+   }
+  },
+  "balanced_accuracy": {
+   "selected": "K5",
+   "thresholds": {
+    "K0": 1.5916760267573409,
+    "K1": 0.052136045118026345,
+    "K3": 0.061737505971015884,
+    "K4": 0.07847223342337997,
+    "K5_up": Infinity,
+    "K5_down": 0.011872459738745952
+   },
+   "development_oof": {
+    "K0": 0.9249403471816581,
+    "K1": 0.7961266263568479,
+    "K3": 0.9296477326290767,
+    "K4": 0.9153939228550357,
+    "K5": 0.9367409488970431,
+    "K7": 0.9315965980978758
+   }
+  }
+ }
+}

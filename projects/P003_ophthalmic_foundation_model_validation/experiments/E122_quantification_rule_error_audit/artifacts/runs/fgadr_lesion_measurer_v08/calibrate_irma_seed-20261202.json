@@ -1,0 +1,9 @@
+{
+ "target": "irma",
+ "seed": 20261202,
+ "threshold": 0.95,
+ "pooled_pixel_dice": 0.06395294025568368,
+ "threshold_is_grid_boundary": true,
+ "validation_images": 275,
+ "checkpoint_sha256": "e332b2bd3734c506dc94d00845ab99a103bc1b24225c2f26db8390cf37a3a8bf"
+}

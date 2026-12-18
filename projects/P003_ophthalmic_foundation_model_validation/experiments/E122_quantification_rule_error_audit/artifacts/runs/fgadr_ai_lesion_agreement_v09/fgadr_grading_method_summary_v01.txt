@@ -1,0 +1,16 @@
+              method    QWK    acc  ref sens  ref spec  ref AUROC  anyDR AUROC
+0          frozen AI  0.697  0.617     0.891     0.809      0.913        0.874
+1              FT AI  0.826  0.718     0.883     0.787      0.936        0.917
+2            expert6  0.807  0.733     0.974     0.809      0.967        0.995
+3            expert4  0.732  0.708     0.970     0.809      0.967        0.994
+4           auto v08  0.721  0.664     0.952     0.447      0.894        0.832
+5           auto v03  0.530  0.480     0.896     0.234      0.829        0.796
+6  auto v08 + AI avg  0.823  0.755     0.917     0.660      0.935        0.921
+7    expert + AI avg  0.907  0.845     0.970     0.872      0.979        0.992
+8  expert + AI stack  0.916  0.870     0.987     0.830      0.973        0.987
+microaneurysm ref AUROC 0.689 anyDR AUROC 0.897 grade spearman 0.258
+hemorrhage ref AUROC 0.934 anyDR AUROC 0.929 grade spearman 0.693
+hard_exudate ref AUROC 0.875 anyDR AUROC 0.874 grade spearman 0.618
+soft_exudate ref AUROC 0.707 anyDR AUROC 0.681 grade spearman 0.282
+irma ref AUROC 0.548 anyDR AUROC 0.542 grade spearman 0.164
+neovascularization ref AUROC 0.513 anyDR AUROC 0.511 grade spearman 0.227

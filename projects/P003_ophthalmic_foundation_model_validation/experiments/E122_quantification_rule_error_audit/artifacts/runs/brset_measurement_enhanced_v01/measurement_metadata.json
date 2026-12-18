@@ -1,0 +1,46 @@
+{
+ "cuda_visible_devices": "9",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "images": 16161,
+ "seconds": 4461,
+ "torch": "2.13.0+cu130",
+ "lesion_segmenter_sha256": {
+  "microaneurysm_109031": "eb81431f82dc15d44ac5113a7a6d24efcb68fb46228e32a97e1af4725e04f888",
+  "microaneurysm_109032": "b7a631407c9fd4e28b1e772ad20afa400edfc0cb5b0517d2c84987ea9c5f022e",
+  "hemorrhage_109031": "25dd42e6adf1d88471c2a1d16bcf563d94e55d7e92162b119fa676ff747be9ab",
+  "hemorrhage_109032": "e9a6bbe51b46f0bf894ef897fbcda39ca0b786b42918627cb9367092fdc232f5",
+  "hard_exudate_109031": "6df7304b9ef698707ea2a06c842f9fe4321ede9e0c4bad56474e1dd3e9de3b0a",
+  "hard_exudate_109032": "1b1775b9ab4e967d1170825df59c0a062659765c19d33ea54c6195a2f7f661cd",
+  "cotton_wool_spot_109031": "ff609471b5379578c264d026294a1dd78d027dac20b5a160b493650284ea194a",
+  "cotton_wool_spot_109032": "581a151083c557ce12cd6af018438ae5c836a6605cef004f3002a915a5925aa9"
+ },
+ "targets_locked_thresholds": {
+  "microaneurysm": [
+   0.9,
+   0.9
+  ],
+  "hemorrhage": [
+   0.9,
+   0.9
+  ],
+  "hard_exudate": [
+   0.9,
+   0.85
+  ],
+  "cotton_wool_spot": [
+   0.85,
+   0.85
+  ]
+ },
+ "threshold_grid": {
+  "locked": null,
+  "095": 0.95,
+  "097": 0.97,
+  "099": 0.99
+ },
+ "vessel_models": 10,
+ "disc_models": 8,
+ "disc_found_fraction": 0.9997524905637027,
+ "median_vessel_area_fraction": 0.15671606910527985,
+ "grid_file_sha256": "6ef2360451051d63c987795adc51ab636d165ce6a63e33c30561626732810b41"
+}

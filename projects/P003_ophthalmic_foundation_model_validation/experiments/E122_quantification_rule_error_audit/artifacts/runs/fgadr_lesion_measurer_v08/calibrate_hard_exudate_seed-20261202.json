@@ -1,0 +1,9 @@
+{
+ "target": "hard_exudate",
+ "seed": 20261202,
+ "threshold": 0.9,
+ "pooled_pixel_dice": 0.49179406258812025,
+ "threshold_is_grid_boundary": false,
+ "validation_images": 275,
+ "checkpoint_sha256": "94277c9f303233d13ba46a32b23cd66e90cfbd8fe752bc6d89a3a2d4552920ce"
+}

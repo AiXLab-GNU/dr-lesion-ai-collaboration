@@ -1,0 +1,12 @@
+{
+ "status": "VPHE_HED_STYLE_TRAINED_TEST_UNOPENED",
+ "checkpoint_sha256": "f94a99ada5e7ff452f9a63bf4622607832b14daea5abbb2757e1d0044772e571",
+ "history": "work/e122_fgadr/measurer_v08/soft_exudate/model_seed-20261202.history.json",
+ "final_train_loss": 0.44598976271255836,
+ "test_used_for_model_selection": false,
+ "target": "soft_exudate",
+ "seed": 20261202,
+ "minutes": 127.8,
+ "cuda_visible_devices": "5",
+ "gpu": "NVIDIA A100 80GB PCIe"
+}

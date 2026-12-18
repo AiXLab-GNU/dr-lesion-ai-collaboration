@@ -1,0 +1,8 @@
+{
+ "referable_rate_non_diabetic": 0.026061493411420205,
+ "n_non_diabetic": 6830,
+ "referable_rate_diabetic": 0.22186751795690343,
+ "n_diabetic": 1253,
+ "ai_positive": 1123,
+ "ai_positive_non_diabetic": 749
+}

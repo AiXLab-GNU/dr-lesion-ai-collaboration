@@ -1,0 +1,39 @@
+# E122 BRSET rule error audit, fixed before any AI prediction or label is examined (protocol v01).
+run_id: brset_rule_error_audit_v01
+row_level_dir: work/e122_brset
+brset_root: resources/datasets/public_dr/brset
+split:
+  seed: 20261116
+  fractions: {development: 0.5, confirmation: 0.5}
+  stratify: [patient_max_icdr, camera]
+overlap_audit:
+  e049_manifest: studies/diabetic_retinopathy/experiments/E049_sota_accuracy_first_dr_grading/artifacts/runs/sota_accuracy_first_dr_grading_v01/grading_manifest.csv
+  dhash64_maximum_hamming_distance_reported_only: 4
+  near_duplicate_rule: top-50 by 32px retinal-field correlation, re-compared at 128px, duplicate if >= 0.995 (decision 60, 2026-11-16)
+ai:
+  checkpoint_run: studies/diabetic_retinopathy/experiments/E049_sota_accuracy_first_dr_grading/artifacts/runs/sota_accuracy_first_dr_grading_v01
+  track: universal
+  tta: horizontal_flip_mean
+  decoding: expected_grade_with_locked_cutpoints
+  primary_decision_min_grade: 2
+  secondary_decision_min_grade: 1
+lesions:
+  generator_run: studies/diabetic_retinopathy/experiments/E109_jichi_any_dr_algorithm_assisted_validation/artifacts/runs/jichi_known_lesion_candidate_generator_v02
+  inference_size: 1280
+  mask: two_seed_intersection_within_fov
+  targets:
+    microaneurysm: {seeds: [109031, 109032], thresholds: [0.90, 0.90]}
+    hemorrhage: {seeds: [109031, 109032], thresholds: [0.90, 0.90]}
+    hard_exudate: {seeds: [109031, 109032], thresholds: [0.90, 0.85]}
+  hemifield_split: fov_centroid_row
+analysis:
+  rule_percentile_grid: [90, 95, 97.5]
+  cv_folds: 5
+  c_grid: [0.01, 0.1, 1.0, 10.0]
+  bootstrap: 2000
+  slope_bootstrap: 1000
+  review_budgets: [0.05, 0.10]
+  random_null_draws: 2000
+  noise_sigma_grid: [0, 0.25, 0.5, 1, 2]
+  noise_repeats: 20
+  noninferiority_margin: 0.01

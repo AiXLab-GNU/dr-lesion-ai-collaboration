@@ -1,0 +1,12 @@
+{
+ "status": "VPHE_HED_STYLE_TRAINED_TEST_UNOPENED",
+ "checkpoint_sha256": "8f56ba8c1466f78116e7874b5fffc8ffcf50b3900549ef88145b1b17d9b5c305",
+ "history": "work/e122_fgadr/measurer_v08/neovascularization/model_seed-20261202.history.json",
+ "final_train_loss": 0.3481185473617016,
+ "test_used_for_model_selection": false,
+ "target": "neovascularization",
+ "seed": 20261202,
+ "minutes": 142.7,
+ "cuda_visible_devices": "7",
+ "gpu": "NVIDIA A100 80GB PCIe"
+}

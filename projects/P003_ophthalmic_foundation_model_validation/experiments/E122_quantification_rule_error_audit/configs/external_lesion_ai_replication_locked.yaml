@@ -1,0 +1,44 @@
+# E122 amendment 11 (decision 60_independent_grader_external_replication_amendment, 2026-12-07): fixed before computation.
+# Only image counts and grade distributions of the two cohorts were inspected before fixing.
+run_id: external_lesion_ai_replication_v11
+row_level_dir: work/e122_external
+cohorts:
+  maples_messidor2:                                   # primary
+    role: primary
+    masks: resources/datasets/public_dr/maples_dr/extracted/{train,test}/{Microaneurysms,Hemorrhages,Exudates,CottonWoolSpots,Neovascularization}/<name>.png
+    images: resources/datasets/public_dr/messidor2/extracted/IMAGES/<name>.png
+    grades: resources/datasets/public_dr/messidor2/google_adjudicated_grades/messidor_data.csv   # adjudicated_dr_grade, independent of MAPLES annotators
+    inclusion: MAPLES-DR train+test names present in Messidor-2 adjudicated grades and gradable
+    expected_n: 162
+    expected_grade_counts: {0: 31, 1: 46, 2: 69, 3: 13, 4: 3}
+    cluster: messidor-2.csv left/right pair
+    lesions: {microaneurysm: Microaneurysms, hemorrhage: Hemorrhages, hard_exudate: Exudates, soft_exudate: CottonWoolSpots, neovascularization: Neovascularization}
+  ddr_grading_test:                                   # secondary
+    role: secondary
+    masks: resources/datasets/public_dr/ddr/extracted/DDR-dataset/lesion_segmentation/{train,valid,test}/label/{EX,HE,MA,SE}/
+    grades: resources/datasets/public_dr/ddr/extracted/DDR-dataset/DR_grading/test.txt
+    inclusion: lesion-segmentation images whose DR_grading split is test (never in E049 development)
+    expected_n: 185
+    expected_grade_counts: {1: 30, 2: 120, 3: 14, 4: 21}
+    cluster: image
+    lesions: {microaneurysm: MA, hemorrhage: HE, hard_exudate: EX, soft_exudate: SE}
+    grader_independence: check Li et al. 2019 before running; record in run metadata
+features: {measure: E122 quantify (mask space, native-resolution FOV), columns: [count_per_million_fov, area_fraction_fov], transform: log1p, area_scale: 1.0e4}
+lesion_classifier:
+  training_data: FGADR train split (amendment-8 split), ground-truth features restricted to the cohort lesions
+  selection: FGADR validation QWK over amendment-9 candidates (LR C 0.01/0.1/1/10; HGB lr 0.03/0.1 x depth 2/3/None, 300 iter)
+  external_refit: false
+automatic_arm:
+  measurer: amendment-8 v08 (two-seed intersection, validation thresholds, 1280 px inference)
+  classifier: FGADR train-split v08 features, same candidates and FGADR-validation selection
+ai:
+  primary: E049 universal checkpoint (SHA-256 vs development lock), flip TTA, argmax
+  secondary: FGADR-fine-tuned E049, 3-seed probability mean (amendment 9)
+combination: equal_probability_average
+predictions:
+  P1_primary: delta_qwk(expert lesions + AI - AI) CI lower > 0 -> replicated; point > 0 with CI incl 0 -> direction only; point <= 0 -> not replicated
+  P2: AI accuracy(agree) - AI accuracy(disagree) CI lower > 0
+  P3: (fixed - broken) / n CI lower > 0
+  P4: delta_qwk(expert) - delta_qwk(v08) CI lower > 0
+inference: {bootstrap: 2000, ci: 0.95, unit: cohort cluster, seed: 20261207}
+compute: {ai_and_v08: GPU required (record CUDA_VISIBLE_DEVICES), features_and_stats: CPU}

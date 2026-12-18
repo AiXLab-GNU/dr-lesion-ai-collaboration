@@ -1,0 +1,71 @@
+{
+ "seed": 20261204,
+ "best_epoch": 8,
+ "best_val_qwk": 0.7216731758430177,
+ "history": [
+  {
+   "epoch": 0,
+   "val_qwk": 0.6643764408082087
+  },
+  {
+   "epoch": 1,
+   "val_qwk": 0.6480303235413565
+  },
+  {
+   "epoch": 2,
+   "val_qwk": 0.6210906964057745
+  },
+  {
+   "epoch": 3,
+   "val_qwk": 0.6328317865492454
+  },
+  {
+   "epoch": 4,
+   "val_qwk": 0.6565150807528972
+  },
+  {
+   "epoch": 5,
+   "val_qwk": 0.6742559710247269
+  },
+  {
+   "epoch": 6,
+   "val_qwk": 0.6764049502941774
+  },
+  {
+   "epoch": 7,
+   "val_qwk": 0.717737868513014
+  },
+  {
+   "epoch": 8,
+   "val_qwk": 0.7216731758430177
+  },
+  {
+   "epoch": 9,
+   "val_qwk": 0.6910762022046676
+  },
+  {
+   "epoch": 10,
+   "val_qwk": 0.7021745214714221
+  },
+  {
+   "epoch": 11,
+   "val_qwk": 0.6895921548485735
+  },
+  {
+   "epoch": 12,
+   "val_qwk": 0.6979717549870474
+  },
+  {
+   "epoch": 13,
+   "val_qwk": 0.6996687852475159
+  }
+ ],
+ "seconds": 241,
+ "cuda_visible_devices": "8",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "init_checkpoint_sha256": "dbe43d43468548180c6e2ca9c3a21ae022d2b7948fd79ab12611fd878888b08d",
+ "train": 300,
+ "validation": 275,
+ "test": 277,
+ "draw_seed": 20261218
+}

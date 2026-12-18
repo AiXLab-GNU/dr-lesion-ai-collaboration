@@ -1,0 +1,85 @@
+{
+ "config": {
+  "run_id": "brset_clinical_record_combination_v05",
+  "base_config": "configs/brset_rule_error_audit_measurement_enhanced_locked.yaml",
+  "decision": "referable_icdr",
+  "features": {
+   "lesions": [
+    "microaneurysm",
+    "hemorrhage",
+    "hard_exudate",
+    "cotton_wool_spot"
+   ],
+   "terms": [
+    "log1p_count",
+    "log1p_area_x1e4"
+   ],
+   "clinical_label_file": "resources/datasets/public_dr/brset/label_brset.csv"
+  },
+  "feature_model": "standardized_logistic_C1",
+  "oof": "patient_groupkfold_5_on_development",
+  "candidates": [
+   "K1",
+   "K3",
+   "K4",
+   "K5",
+   "K7"
+  ],
+  "reference": "K0",
+  "override_grid_percentiles": [
+   1,
+   99
+  ],
+  "primary": {
+   "metric": "accuracy",
+   "threshold_rule": "max_development_oof_accuracy"
+  },
+  "key_secondary": {
+   "metric": "balanced_accuracy",
+   "threshold_rule": "max_development_oof_balanced_accuracy"
+  },
+  "tie_break": "table_order",
+  "bootstrap": 2000,
+  "seed": 20261119
+ },
+ "selection": {
+  "accuracy": {
+   "selected": "K5",
+   "thresholds": {
+    "K0": 1.992990706115961,
+    "K1": 0.49192026057235155,
+    "K3": 0.35535870559193133,
+    "K4": 0.513704459930887,
+    "K5_up": Infinity,
+    "K5_down": 0.06978962868807533
+   },
+   "development_oof": {
+    "K0": 0.9589007179995048,
+    "K1": 0.963357266650161,
+    "K3": 0.9707848477345877,
+    "K4": 0.9648427828670463,
+    "K5": 0.9723941569695469,
+    "K7": 0.9709086407526616
+   }
+  },
+  "balanced_accuracy": {
+   "selected": "K5",
+   "thresholds": {
+    "K0": 1.5916760267573409,
+    "K1": 0.047067424007558985,
+    "K3": 0.049100444694973044,
+    "K4": 0.06263141001993605,
+    "K5_up": 0.33182340528613735,
+    "K5_down": 0.002381957093980216
+   },
+   "development_oof": {
+    "K0": 0.9249403471816581,
+    "K1": 0.8825927663346106,
+    "K3": 0.9269546164966542,
+    "K4": 0.9284002670281168,
+    "K5": 0.935516036346496,
+    "K7": 0.925750283604609
+   }
+  }
+ }
+}

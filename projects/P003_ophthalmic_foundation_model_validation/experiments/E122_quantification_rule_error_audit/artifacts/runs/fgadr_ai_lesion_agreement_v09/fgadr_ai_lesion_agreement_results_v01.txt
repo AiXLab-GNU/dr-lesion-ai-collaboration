@@ -1,0 +1,50 @@
+expert lesion presence % by grade (all 1842):
+        microaneurysm  hemorrhage  ...  irma  neovascularization
+grade                             ...                          
+0                9.0         4.0  ...   0.0                 0.0
+1               92.0        25.0  ...   1.0                 0.0
+2               81.0        85.0  ...   7.0                 1.0
+3               83.0        98.0  ...  14.0                 1.0
+4               71.0        91.0  ...   8.0                12.0
+
+[5 rows x 6 columns] 
+n by grade [101, 212, 595, 647, 287]
+split counts {'train': 1290, 'test': 277, 'validation': 275}
+agree 0.61 169 disagree 108
+agree AI 0.899 lesions 0.899 combined 0.899 n 169
+disagree AI 0.435 lesions 0.472 combined 0.759 n 108
+all AI 0.718 lesions 0.733 combined 0.845 n 277
+AI higher grade 50 AI 0.58 les 0.34 comb 0.76 comb sides with AI 0.5 with les 0.5
+lesions higher grade 58 AI 0.31 les 0.586 comb 0.759 comb sides with AI 0.33 with les 0.66
+changed 64 corrected 46 broken 11 changed both wrong 7 still wrong unchanged 25
+       corr  brk  both  AIwrong  combwrong
+grade                                     
+0         6    0     0        8          2
+1         9    2     3       15          8
+2        19    1     0       28         10
+3         7    2     3       11          6
+4         5    6     1       16         17
+          corr  brk    n  AIright  combright
+profile                                     
+H/EX/CWS    26    8  212      162        180
+IRMA/NV      5    2   25       16         19
+MA only      9    0   24       12         21
+none         6    1   16        9         14
+corrected moves (AI->comb): {'1->2 (true 2)': 18, '1->0 (true 0)': 5, '2->1 (true 1)': 5, '3->4 (true 4)': 5, '0->1 (true 1)': 4, '4->3 (true 3)': 4, '2->3 (true 3)': 3, '4->2 (true 2)': 1, '2->0 (true 0)': 1}
+broken moves: {'4->3 (true 4)': 5, '3->4 (true 3)': 2, '1->2 (true 1)': 1, '4->2 (true 4)': 1, '1->0 (true 1)': 1, '2->3 (true 2)': 1}
+AI referable sens 0.883 spec 0.787 acc 0.866
+lesions referable sens 0.974 spec 0.809 acc 0.946
+comb referable sens 0.97 spec 0.872 acc 0.953
+--- AI error correction, expert vs automatic lesions ---
+GT (6 lesions, count+area) | AI wrong 78 fixed 46 broken 11 combined wrong 43 | disagree 108 AI errors in disagreement 61 AI acc agree 0.899 disagree 0.435
+  grade 0 AI wrong 8 fixed 6 broken 0
+  grade 1 AI wrong 15 fixed 9 broken 2
+  grade 2 AI wrong 28 fixed 19 broken 1
+  grade 3 AI wrong 11 fixed 7 broken 2
+  grade 4 AI wrong 16 fixed 5 broken 6
+v08 auto (6 lesions, count+area) | AI wrong 78 fixed 17 broken 7 combined wrong 68 | disagree 91 AI errors in disagreement 44 AI acc agree 0.817 disagree 0.516
+  grade 0 AI wrong 8 fixed 0 broken 1
+  grade 1 AI wrong 15 fixed 1 broken 1
+  grade 2 AI wrong 28 fixed 9 broken 0
+  grade 3 AI wrong 11 fixed 6 broken 1
+  grade 4 AI wrong 16 fixed 1 broken 4

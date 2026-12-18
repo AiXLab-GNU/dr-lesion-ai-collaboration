@@ -1,0 +1,62 @@
+{
+ "amendment": "60_clinical_reason_hypothesis_amendment_v01_ko.md",
+ "exploratory": true,
+ "lock_sha256": "e4a144deb8aa42ee38e92ed6947fb596730f2d2790cb1185871c5b2df5e4d789",
+ "false_reassurance_composition": {
+  "referable_icdr": {
+   "ai_positive_errors_with_support": 194,
+   "reference_grade": {
+    "0": 189,
+    "1": 5
+   },
+   "hemorrhage_above_threshold": 160,
+   "hard_exudate_above_threshold": 89
+  },
+  "any_dr_icdr": {
+   "ai_positive_errors_with_support": 113,
+   "reference_grade": {
+    "0": 113
+   },
+   "microaneurysm_above_threshold": 69,
+   "hemorrhage_above_threshold": 79,
+   "hard_exudate_above_threshold": 30
+  },
+  "referable_sdrg": {
+   "ai_positive_errors_with_support": 197,
+   "reference_grade": {
+    "0": 189,
+    "1": 8
+   },
+   "hemorrhage_above_threshold": 162,
+   "hard_exudate_above_threshold": 91
+  }
+ },
+ "central": {
+  "decision": "referable_icdr",
+  "reason": "quantified_rule",
+  "ai_side": "ai_positive",
+  "images": 1124,
+  "support_images": 372,
+  "oppose_images": 752,
+  "ai_accuracy_support": 0.478494623655914,
+  "ai_accuracy_oppose": 0.32978723404255317,
+  "false_reassurance": 0.27793696275071633,
+  "false_alarm": 0.5821596244131455,
+  "support_rate": 0.3309608540925267,
+  "validity_difference": 0.14870738961336083,
+  "ci_low": 0.0714980835651038,
+  "ci_high": 0.2158073603804996,
+  "p_two_sided": 0.0
+ },
+ "verdict": {
+  "valid_reason": true,
+  "measurement_dependent": false,
+  "noise_validity_curve_ai_positive": [
+   0.14870738961336083,
+   0.15723393641878572,
+   0.1687660630000095,
+   0.1647013993152982,
+   0.11741532639242311
+  ]
+ }
+}

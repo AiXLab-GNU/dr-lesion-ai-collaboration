@@ -1,0 +1,39 @@
+{
+ "cuda_visible_devices": "6",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "images": 16161,
+ "seconds": 3661,
+ "e049_checkpoint_sha256": "dbe43d43468548180c6e2ca9c3a21ae022d2b7948fd79ab12611fd878888b08d",
+ "e049_cutpoints": [
+  0.724917542932831,
+  1.0574080986620622,
+  2.8132612615253723,
+  3.8397168121680396
+ ],
+ "segmenter_checkpoint_sha256": {
+  "microaneurysm_109031": "eb81431f82dc15d44ac5113a7a6d24efcb68fb46228e32a97e1af4725e04f888",
+  "microaneurysm_109032": "b7a631407c9fd4e28b1e772ad20afa400edfc0cb5b0517d2c84987ea9c5f022e",
+  "hemorrhage_109031": "25dd42e6adf1d88471c2a1d16bcf563d94e55d7e92162b119fa676ff747be9ab",
+  "hemorrhage_109032": "e9a6bbe51b46f0bf894ef897fbcda39ca0b786b42918627cb9367092fdc232f5",
+  "hard_exudate_109031": "6df7304b9ef698707ea2a06c842f9fe4321ede9e0c4bad56474e1dd3e9de3b0a",
+  "hard_exudate_109032": "1b1775b9ab4e967d1170825df59c0a062659765c19d33ea54c6195a2f7f661cd"
+ },
+ "torch": "2.13.0+cu130",
+ "predicted_grade_counts": {
+  "0": 1073,
+  "1": 6240,
+  "2": 8211,
+  "3": 472,
+  "4": 165
+ },
+ "lesion_positive_fraction": {
+  "microaneurysm": 1.0,
+  "hemorrhage": 0.9554483014664934,
+  "hard_exudate": 0.9728358393663759
+ },
+ "median_seed_dice": {
+  "microaneurysm": 0.8141731949132751,
+  "hemorrhage": 0.5932016681092139,
+  "hard_exudate": 0.6333455478197142
+ }
+}

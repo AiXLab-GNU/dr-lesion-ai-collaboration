@@ -1,0 +1,668 @@
+{
+ "amendment": "60_clinical_reason_and_explanation_hypotheses_amendment_v01_ko.md",
+ "exploratory": true,
+ "lock_sha256": "e4a144deb8aa42ee38e92ed6947fb596730f2d2790cb1185871c5b2df5e4d789",
+ "referable_icdr": {
+  "confirmation": {
+   "R5_strong_oppose": {
+    "images": 96,
+    "observed_ai_accuracy": 0.08333333333333333,
+    "expected_from_ai_confidence": 0.1997433101680266,
+    "difference": -0.11640997683469327,
+    "ci_low": -0.17294206541898527,
+    "ci_high": -0.05654239231723586
+   },
+   "R5b_confident_strong_oppose": {
+    "images": 8,
+    "ai_correct": 0
+   },
+   "E1_spearman_ai_grade_vs_rule_margin": {
+    "rho": 0.5023836171069328,
+    "ci_low": 0.4501322137684286,
+    "ci_high": 0.5553651607731586
+   },
+   "E2_low_confidence_coverage": {
+    "low_confidence_images": 439,
+    "explained_below_threshold": 364,
+    "coverage": 0.8291571753986332,
+    "ai_accuracy_explained": 0.10164835164835162
+   },
+   "E3_strong_oppose_trend": {
+    "z": -7.89755425079547,
+    "p_two_sided": 2.8442922202402274e-15
+   },
+   "E4_low_confidence_ai_accuracy": {
+    "explained": 0.10164835164835162,
+    "lesions_present": 0.053333333333333344
+   },
+   "E5_cv_r2_ai_grade_from_lesions": {
+    "ai_positive": 0.33873757191708276,
+    "all_images": 0.3491351192241078
+   },
+   "misleading_explanation": {
+    "images": 75,
+    "ai_accuracy": 0.053333333333333344,
+    "reference_grade": {
+     "0": 66,
+     "1": 5,
+     "2": 3,
+     "4": 1
+    }
+   },
+   "verdict": {
+    "beyond_ai_confidence": true,
+    "H_E_supported": true
+   },
+   "false_negative_side": {
+    "ai_negative_images": 6959,
+    "false_negatives": 30,
+    "lesions_present": {
+     "images": 438,
+     "fn_rate": 0.00684931506849315,
+     "fn_rate_expected_from_ai_confidence": 0.0051656188213503405,
+     "difference": 0.0016836962471428098,
+     "ci_low": -0.004858164439344971,
+     "ci_high": 0.00967636191529478,
+     "fn_caught": 3
+    },
+    "lesions_absent_fn_rate": 0.004140469253182027,
+    "strong_presence": {
+     "images": 32,
+     "fn_rate": 0.0,
+     "fn_caught": 0
+    },
+    "fn_reference_grade": {
+     "2": 25,
+     "4": 5
+    },
+    "fn_in_least_confident_quintile": 15,
+    "fn_expected_grade_mean": 1.1828499920201414,
+    "decision_threshold": 1.5911942685994518,
+    "fn_macular_edema_flag": 0.0,
+    "true_positive_macular_edema_flag": 0.42488262910798125,
+    "median_counts": {
+     "false_negative": {
+      "hemorrhage": 1.197655908316993,
+      "hard_exudate": 3.0106496558804237
+     },
+     "true_negative": {
+      "hemorrhage": 0.7637175120934668,
+      "hard_exudate": 2.0472163146762545
+     }
+    }
+   }
+  },
+  "development": {
+   "R5_strong_oppose": {
+    "images": 86,
+    "observed_ai_accuracy": 0.06976744186046512,
+    "expected_from_ai_confidence": 0.18011666301679982,
+    "difference": -0.1103492211563347,
+    "ci_low": -0.17051329939282708,
+    "ci_high": -0.04703585865879869
+   },
+   "R5b_confident_strong_oppose": {
+    "images": 6,
+    "ai_correct": 1
+   },
+   "E1_spearman_ai_grade_vs_rule_margin": {
+    "rho": 0.492073772218334,
+    "ci_low": 0.43670828025397923,
+    "ci_high": 0.5435778574861457
+   },
+   "E2_low_confidence_coverage": {
+    "low_confidence_images": 443,
+    "explained_below_threshold": 367,
+    "coverage": 0.8284424379232506,
+    "ai_accuracy_explained": 0.13351498637602177
+   },
+   "E3_strong_oppose_trend": {
+    "z": -8.162033409108231,
+    "p_two_sided": 3.2943104676968605e-16
+   },
+   "E4_low_confidence_ai_accuracy": {
+    "explained": 0.13351498637602177,
+    "lesions_present": 0.013157894736842146
+   },
+   "E5_cv_r2_ai_grade_from_lesions": {
+    "ai_positive": 0.3543935143771305,
+    "all_images": 0.35714843397904605
+   },
+   "misleading_explanation": {
+    "images": 76,
+    "ai_accuracy": 0.013157894736842146,
+    "reference_grade": {
+     "0": 71,
+     "1": 4,
+     "2": 1
+    }
+   },
+   "verdict": {
+    "beyond_ai_confidence": true,
+    "H_E_supported": true
+   },
+   "false_negative_side": {
+    "ai_negative_images": 6972,
+    "false_negatives": 29,
+    "lesions_present": {
+     "images": 393,
+     "fn_rate": 0.007633587786259542,
+     "fn_rate_expected_from_ai_confidence": 0.003884308061036199,
+     "difference": 0.0037492797252233426,
+     "ci_low": -0.003423024285293773,
+     "ci_high": 0.012880931062182157,
+     "fn_caught": 3
+    },
+    "lesions_absent_fn_rate": 0.003951968384252926,
+    "strong_presence": {
+     "images": 32,
+     "fn_rate": 0.0,
+     "fn_caught": 0
+    },
+    "fn_reference_grade": {
+     "2": 26,
+     "4": 3
+    },
+    "fn_in_least_confident_quintile": 14,
+    "fn_expected_grade_mean": 1.2472846739322505,
+    "decision_threshold": 1.5911942685994518,
+    "fn_macular_edema_flag": 0.034482758620689655,
+    "true_positive_macular_edema_flag": 0.37528604118993136,
+    "median_counts": {
+     "false_negative": {
+      "hemorrhage": 0.9665510510517769,
+      "hard_exudate": 3.0730935296015733
+     },
+     "true_negative": {
+      "hemorrhage": 0.7616571628778455,
+      "hard_exudate": 2.0382928991225917
+     }
+    }
+   }
+  },
+  "both_halves_false_negative_side": {
+   "ai_negative_images": 13931,
+   "false_negatives": 59,
+   "lesions_present": {
+    "images": 831,
+    "fn_rate": 0.007220216606498195,
+    "fn_rate_expected_from_ai_confidence": 0.0045450088377960865,
+    "difference": 0.0026752077687021087,
+    "ci_low": -0.0025159975159122134,
+    "ci_high": 0.008826447173074695,
+    "fn_caught": 6
+   },
+   "lesions_absent_fn_rate": 0.0040458015267175575,
+   "strong_presence": {
+    "images": 64,
+    "fn_rate": 0.0,
+    "fn_caught": 0
+   },
+   "fn_reference_grade": {
+    "2": 51,
+    "4": 8
+   },
+   "fn_in_least_confident_quintile": 29,
+   "fn_expected_grade_mean": 1.214521276349822,
+   "decision_threshold": 1.5911942685994518,
+   "fn_macular_edema_flag": 0.01694915254237288,
+   "true_positive_macular_edema_flag": 0.39976825028968715,
+   "median_counts": {
+    "false_negative": {
+     "hemorrhage": 1.191624405707118,
+     "hard_exudate": 3.012257571193549
+    },
+    "true_negative": {
+     "hemorrhage": 0.7631580856624827,
+     "hard_exudate": 2.0408647451872604
+    }
+   }
+  }
+ },
+ "any_dr_icdr": {
+  "confirmation": {
+   "R5_strong_oppose": {
+    "images": 93,
+    "observed_ai_accuracy": 0.1827956989247312,
+    "expected_from_ai_confidence": 0.3310990939927681,
+    "difference": -0.14830339506803691,
+    "ci_low": -0.22671171497345718,
+    "ci_high": -0.06761092924677747
+   },
+   "R5b_confident_strong_oppose": {
+    "images": 16,
+    "ai_correct": 4
+   },
+   "E1_spearman_ai_grade_vs_rule_margin": {
+    "rho": 0.4587153077726687,
+    "ci_low": 0.40165963756372963,
+    "ci_high": 0.5115002566068418
+   },
+   "E2_low_confidence_coverage": {
+    "low_confidence_images": 439,
+    "explained_below_threshold": 389,
+    "coverage": 0.8861047835990888,
+    "ai_accuracy_explained": 0.1413881748071979
+   },
+   "E3_strong_oppose_trend": {
+    "z": -4.345983865580174,
+    "p_two_sided": 1.386527613098498e-05
+   },
+   "E4_low_confidence_ai_accuracy": {
+    "explained": 0.1413881748071979,
+    "lesions_present": 0.19999999999999996
+   },
+   "E5_cv_r2_ai_grade_from_lesions": {
+    "ai_positive": 0.33873757191708276,
+    "all_images": 0.3491351192241078
+   },
+   "misleading_explanation": {
+    "images": 50,
+    "ai_accuracy": 0.19999999999999996,
+    "reference_grade": {
+     "0": 40,
+     "1": 5,
+     "2": 4,
+     "4": 1
+    }
+   },
+   "verdict": {
+    "beyond_ai_confidence": true,
+    "H_E_supported": true
+   },
+   "false_negative_side": {
+    "ai_negative_images": 6959,
+    "false_negatives": 73,
+    "lesions_present": {
+     "images": 297,
+     "fn_rate": 0.04377104377104377,
+     "fn_rate_expected_from_ai_confidence": 0.011617454218167508,
+     "difference": 0.03215358955287627,
+     "ci_low": 0.010343730747778702,
+     "ci_high": 0.056651469719638595,
+     "fn_caught": 13
+    },
+    "lesions_absent_fn_rate": 0.009006304413089163,
+    "strong_presence": {
+     "images": 95,
+     "fn_rate": 0.07368421052631578,
+     "fn_caught": 7
+    },
+    "fn_reference_grade": {
+     "1": 43,
+     "2": 25,
+     "4": 5
+    },
+    "fn_in_least_confident_quintile": 37,
+    "fn_expected_grade_mean": 1.192092542246283,
+    "decision_threshold": 1.5911942685994518,
+    "fn_macular_edema_flag": 0.0,
+    "true_positive_macular_edema_flag": 0.4090909090909091,
+    "median_counts": {
+     "false_negative": {
+      "microaneurysm": 22.08562031106421,
+      "hemorrhage": 1.2729821005986834,
+      "hard_exudate": 3.061426762635593
+     },
+     "true_negative": {
+      "microaneurysm": 18.034804887396405,
+      "hemorrhage": 0.7636181756616351,
+      "hard_exudate": 2.0452035182086044
+     }
+    }
+   }
+  },
+  "development": {
+   "R5_strong_oppose": {
+    "images": 97,
+    "observed_ai_accuracy": 0.16494845360824742,
+    "expected_from_ai_confidence": 0.29448074748256675,
+    "difference": -0.12953229387431933,
+    "ci_low": -0.20280626649769468,
+    "ci_high": -0.051466704642661086
+   },
+   "R5b_confident_strong_oppose": {
+    "images": 11,
+    "ai_correct": 2
+   },
+   "E1_spearman_ai_grade_vs_rule_margin": {
+    "rho": 0.48519700499796026,
+    "ci_low": 0.42964772963608683,
+    "ci_high": 0.5375971688650683
+   },
+   "E2_low_confidence_coverage": {
+    "low_confidence_images": 443,
+    "explained_below_threshold": 389,
+    "coverage": 0.8781038374717833,
+    "ai_accuracy_explained": 0.14652956298200515
+   },
+   "E3_strong_oppose_trend": {
+    "z": -6.222924533807503,
+    "p_two_sided": 4.879721324164443e-10
+   },
+   "E4_low_confidence_ai_accuracy": {
+    "explained": 0.14652956298200515,
+    "lesions_present": 0.18518518518518523
+   },
+   "E5_cv_r2_ai_grade_from_lesions": {
+    "ai_positive": 0.3543935143771305,
+    "all_images": 0.35714843397904605
+   },
+   "misleading_explanation": {
+    "images": 54,
+    "ai_accuracy": 0.18518518518518523,
+    "reference_grade": {
+     "0": 44,
+     "1": 5,
+     "2": 5
+    }
+   },
+   "verdict": {
+    "beyond_ai_confidence": true,
+    "H_E_supported": true
+   },
+   "false_negative_side": {
+    "ai_negative_images": 6972,
+    "false_negatives": 71,
+    "lesions_present": {
+     "images": 276,
+     "fn_rate": 0.07246376811594203,
+     "fn_rate_expected_from_ai_confidence": 0.00851072820603629,
+     "difference": 0.06395303990990574,
+     "ci_low": 0.030866472573598133,
+     "ci_high": 0.10276056551411773,
+     "fn_caught": 20
+    },
+    "lesions_absent_fn_rate": 0.0076164874551971325,
+    "strong_presence": {
+     "images": 87,
+     "fn_rate": 0.12643678160919541,
+     "fn_caught": 11
+    },
+    "fn_reference_grade": {
+     "1": 42,
+     "2": 26,
+     "4": 3
+    },
+    "fn_in_least_confident_quintile": 30,
+    "fn_expected_grade_mean": 1.1954267439134827,
+    "decision_threshold": 1.5911942685994518,
+    "fn_macular_edema_flag": 0.056338028169014086,
+    "true_positive_macular_edema_flag": 0.37209302325581395,
+    "median_counts": {
+     "false_negative": {
+      "microaneurysm": 21.496248051689264,
+      "hemorrhage": 1.5266697759841106,
+      "hard_exudate": 4.200284499270084
+     },
+     "true_negative": {
+      "microaneurysm": 17.857379863873675,
+      "hemorrhage": 0.7239768337066238,
+      "hard_exudate": 2.0379621397583487
+     }
+    }
+   }
+  },
+  "both_halves_false_negative_side": {
+   "ai_negative_images": 13931,
+   "false_negatives": 144,
+   "lesions_present": {
+    "images": 573,
+    "fn_rate": 0.05759162303664921,
+    "fn_rate_expected_from_ai_confidence": 0.010000003825783253,
+    "difference": 0.04759161921086596,
+    "ci_low": 0.027701686390254554,
+    "ci_high": 0.0697148374236952,
+    "fn_caught": 33
+   },
+   "lesions_absent_fn_rate": 0.008309627189699057,
+   "strong_presence": {
+    "images": 182,
+    "fn_rate": 0.0989010989010989,
+    "fn_caught": 18
+   },
+   "fn_reference_grade": {
+    "1": 85,
+    "2": 51,
+    "4": 8
+   },
+   "fn_in_least_confident_quintile": 67,
+   "fn_expected_grade_mean": 1.1937364889016382,
+   "decision_threshold": 1.5911942685994518,
+   "fn_macular_edema_flag": 0.027777777777777776,
+   "true_positive_macular_edema_flag": 0.39037433155080214,
+   "median_counts": {
+    "false_negative": {
+     "microaneurysm": 21.67717990977893,
+     "hemorrhage": 1.3209616852008994,
+     "hard_exudate": 3.758278460892823
+    },
+    "true_negative": {
+     "microaneurysm": 17.937648733004078,
+     "hemorrhage": 0.7629462440792193,
+     "hard_exudate": 2.0397803054622
+    }
+   }
+  }
+ },
+ "referable_sdrg": {
+  "confirmation": {
+   "R5_strong_oppose": {
+    "images": 96,
+    "observed_ai_accuracy": 0.07291666666666667,
+    "expected_from_ai_confidence": 0.15703636006391694,
+    "difference": -0.08411969339725027,
+    "ci_low": -0.13859889317749238,
+    "ci_high": -0.02540822748083621
+   },
+   "R5b_confident_strong_oppose": {
+    "images": 8,
+    "ai_correct": 0
+   },
+   "E1_spearman_ai_grade_vs_rule_margin": {
+    "rho": 0.5023836171069328,
+    "ci_low": 0.4501322137684286,
+    "ci_high": 0.5553651607731586
+   },
+   "E2_low_confidence_coverage": {
+    "low_confidence_images": 439,
+    "explained_below_threshold": 364,
+    "coverage": 0.8291571753986332,
+    "ai_accuracy_explained": 0.06043956043956045
+   },
+   "E3_strong_oppose_trend": {
+    "z": -7.89755425079547,
+    "p_two_sided": 2.8442922202402274e-15
+   },
+   "E4_low_confidence_ai_accuracy": {
+    "explained": 0.06043956043956045,
+    "lesions_present": 0.040000000000000036
+   },
+   "E5_cv_r2_ai_grade_from_lesions": {
+    "ai_positive": 0.33873757191708276,
+    "all_images": 0.3491351192241078
+   },
+   "misleading_explanation": {
+    "images": 75,
+    "ai_accuracy": 0.040000000000000036,
+    "reference_grade": {
+     "0": 66,
+     "1": 6,
+     "2": 1,
+     "3": 1,
+     "4": 1
+    }
+   },
+   "verdict": {
+    "beyond_ai_confidence": true,
+    "H_E_supported": true
+   },
+   "false_negative_side": {
+    "ai_negative_images": 6959,
+    "false_negatives": 11,
+    "lesions_present": {
+     "images": 438,
+     "fn_rate": 0.00228310502283105,
+     "fn_rate_expected_from_ai_confidence": 0.002420780359337638,
+     "difference": -0.00013767533650658808,
+     "ci_low": -0.0036365416909605454,
+     "ci_high": 0.004676090146196685,
+     "fn_caught": 1
+    },
+    "lesions_absent_fn_rate": 0.0015335071308081583,
+    "strong_presence": {
+     "images": 32,
+     "fn_rate": 0.0,
+     "fn_caught": 0
+    },
+    "fn_reference_grade": {
+     "2": 5,
+     "3": 1,
+     "4": 5
+    },
+    "fn_in_least_confident_quintile": 5,
+    "fn_expected_grade_mean": 1.0660538920056049,
+    "decision_threshold": 1.5911942685994518,
+    "fn_macular_edema_flag": 0.0,
+    "true_positive_macular_edema_flag": 0.43342036553524804,
+    "median_counts": {
+     "false_negative": {
+      "hemorrhage": 0.9341339795672204,
+      "hard_exudate": 4.327545283942975
+     },
+     "true_negative": {
+      "hemorrhage": 0.7637355937275054,
+      "hard_exudate": 2.0474030100425233
+     }
+    }
+   }
+  },
+  "development": {
+   "R5_strong_oppose": {
+    "images": 86,
+    "observed_ai_accuracy": 0.023255813953488372,
+    "expected_from_ai_confidence": 0.13247073233393342,
+    "difference": -0.10921491838044504,
+    "ci_low": -0.1551564439216059,
+    "ci_high": -0.057824605312945775
+   },
+   "R5b_confident_strong_oppose": {
+    "images": 6,
+    "ai_correct": 0
+   },
+   "E1_spearman_ai_grade_vs_rule_margin": {
+    "rho": 0.492073772218334,
+    "ci_low": 0.43670828025397923,
+    "ci_high": 0.5435778574861457
+   },
+   "E2_low_confidence_coverage": {
+    "low_confidence_images": 443,
+    "explained_below_threshold": 367,
+    "coverage": 0.8284424379232506,
+    "ai_accuracy_explained": 0.07901907356948223
+   },
+   "E3_strong_oppose_trend": {
+    "z": -8.162033409108231,
+    "p_two_sided": 3.2943104676968605e-16
+   },
+   "E4_low_confidence_ai_accuracy": {
+    "explained": 0.07901907356948223,
+    "lesions_present": 0.013157894736842146
+   },
+   "E5_cv_r2_ai_grade_from_lesions": {
+    "ai_positive": 0.3543935143771305,
+    "all_images": 0.35714843397904605
+   },
+   "misleading_explanation": {
+    "images": 76,
+    "ai_accuracy": 0.013157894736842146,
+    "reference_grade": {
+     "0": 71,
+     "1": 4,
+     "3": 1
+    }
+   },
+   "verdict": {
+    "beyond_ai_confidence": true,
+    "H_E_supported": true
+   },
+   "false_negative_side": {
+    "ai_negative_images": 6972,
+    "false_negatives": 16,
+    "lesions_present": {
+     "images": 393,
+     "fn_rate": 0.005089058524173028,
+     "fn_rate_expected_from_ai_confidence": 0.0023187388133085332,
+     "difference": 0.002770319710864495,
+     "ci_low": -0.0025131546414921308,
+     "ci_high": 0.010555342646913731,
+     "fn_caught": 2
+    },
+    "lesions_absent_fn_rate": 0.002127982976136191,
+    "strong_presence": {
+     "images": 32,
+     "fn_rate": 0.0,
+     "fn_caught": 0
+    },
+    "fn_reference_grade": {
+     "2": 13,
+     "4": 3
+    },
+    "fn_in_least_confident_quintile": 9,
+    "fn_expected_grade_mean": 1.2475115467735236,
+    "decision_threshold": 1.5911942685994518,
+    "fn_macular_edema_flag": 0.0625,
+    "true_positive_macular_edema_flag": 0.3756476683937824,
+    "median_counts": {
+     "false_negative": {
+      "hemorrhage": 0.9276010881975647,
+      "hard_exudate": 2.731999739864833
+     },
+     "true_negative": {
+      "hemorrhage": 0.7620482790565702,
+      "hard_exudate": 2.0384411790839048
+     }
+    }
+   }
+  },
+  "both_halves_false_negative_side": {
+   "ai_negative_images": 13931,
+   "false_negatives": 27,
+   "lesions_present": {
+    "images": 831,
+    "fn_rate": 0.0036101083032490976,
+    "fn_rate_expected_from_ai_confidence": 0.002439845607610824,
+    "difference": 0.0011702626956382736,
+    "ci_low": -0.002200407601208592,
+    "ci_high": 0.005924543938481399,
+    "fn_caught": 3
+   },
+   "lesions_absent_fn_rate": 0.00183206106870229,
+   "strong_presence": {
+    "images": 64,
+    "fn_rate": 0.0,
+    "fn_caught": 0
+   },
+   "fn_reference_grade": {
+    "2": 18,
+    "3": 1,
+    "4": 8
+   },
+   "fn_in_least_confident_quintile": 14,
+   "fn_expected_grade_mean": 1.1735843540902975,
+   "decision_threshold": 1.5911942685994518,
+   "fn_macular_edema_flag": 0.037037037037037035,
+   "true_positive_macular_edema_flag": 0.4044213263979194,
+   "median_counts": {
+    "false_negative": {
+     "hemorrhage": 0.9341339795672204,
+     "hard_exudate": 3.0730935296015733
+    },
+    "true_negative": {
+     "hemorrhage": 0.7632267190422152,
+     "hard_exudate": 2.041267805165954
+    }
+   }
+  }
+ }
+}

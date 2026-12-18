@@ -1,0 +1,18 @@
+validation-chosen weights: {'Expert lesion masks': 'weight on lesions 0.45', 'Automatic lesions (v08)': 'weight on lesions 0.50'}
+test n per grade: [15 32 90 97 43]
+                                                                QWK  accuracy  referable AUROC  any-DR AUROC correct by grade 0/1/2/3/4
+Fine-tuned image AI                                           0.826     0.718            0.936         0.917              7/17/62/86/27
+Expert lesion masks                                           0.807     0.733            0.967         0.995             14/21/82/72/14
+Expert lesion masks + AI: equal average                       0.907     0.845            0.979         0.992             13/24/80/91/26
+Expert lesion masks + AI: weighted average (w from val)       0.894     0.827            0.979         0.992             11/23/78/91/26
+Expert lesion masks + AI: stacked LR (fit on val, C=0.1)      0.916     0.870            0.973         0.987             14/23/83/91/30
+Automatic lesions (v08)                                       0.721     0.664            0.894         0.832              4/10/75/82/13
+Automatic lesions (v08) + AI: equal average                   0.823     0.755            0.935         0.921              6/17/71/91/24
+Automatic lesions (v08) + AI: weighted average (w from val)   0.823     0.755            0.935         0.921              6/17/71/91/24
+Automatic lesions (v08) + AI: stacked LR (fit on val, C=0.1)  0.829     0.758            0.933         0.923               4/9/76/92/29
+Expert lesion masks + AI: weighted average (w from val)  vs  Fine-tuned image AI: QWK +0.068 (+0.028~+0.115) | acc +0.108 (+0.061~+0.159) | ref AUROC +0.043 (+0.022~+0.067) | anyDR AUROC +0.075 (+0.022~+0.146)
+Expert lesion masks + AI: weighted average (w from val)  vs  Expert lesion masks: QWK +0.087 (+0.028~+0.160) | acc +0.094 (+0.043~+0.144) | ref AUROC +0.012 (+0.000~+0.028) | anyDR AUROC -0.003 (-0.013~+0.004)
+Expert lesion masks + AI: equal average  vs  Fine-tuned image AI: QWK +0.081 (+0.036~+0.132) | acc +0.126 (+0.079~+0.181) | ref AUROC +0.044 (+0.022~+0.069) | anyDR AUROC +0.076 (+0.022~+0.146)
+Expert lesion masks + AI: equal average  vs  Expert lesion masks: QWK +0.100 (+0.048~+0.170) | acc +0.112 (+0.065~+0.155) | ref AUROC +0.013 (+0.001~+0.027) | anyDR AUROC -0.003 (-0.012~+0.004)
+Automatic lesions (v08) + AI: weighted average (w from val)  vs  Fine-tuned image AI: QWK -0.003 (-0.040~+0.033) | acc +0.036 (+0.004~+0.069) | ref AUROC -0.001 (-0.014~+0.011) | anyDR AUROC +0.005 (-0.039~+0.056)
+Automatic lesions (v08) + AI: equal average  vs  Fine-tuned image AI: QWK -0.003 (-0.040~+0.033) | acc +0.036 (+0.004~+0.069) | ref AUROC -0.001 (-0.014~+0.011) | anyDR AUROC +0.005 (-0.039~+0.056)

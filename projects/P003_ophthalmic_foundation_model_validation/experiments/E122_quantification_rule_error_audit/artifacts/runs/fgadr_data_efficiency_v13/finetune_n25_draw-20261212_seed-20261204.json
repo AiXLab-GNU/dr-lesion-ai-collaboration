@@ -1,0 +1,43 @@
+{
+ "seed": 20261204,
+ "best_epoch": 1,
+ "best_val_qwk": 0.6815845963702596,
+ "history": [
+  {
+   "epoch": 0,
+   "val_qwk": 0.6643764408082087
+  },
+  {
+   "epoch": 1,
+   "val_qwk": 0.6815845963702596
+  },
+  {
+   "epoch": 2,
+   "val_qwk": 0.6684262619597493
+  },
+  {
+   "epoch": 3,
+   "val_qwk": 0.6596974678167077
+  },
+  {
+   "epoch": 4,
+   "val_qwk": 0.6365752110962974
+  },
+  {
+   "epoch": 5,
+   "val_qwk": 0.6344480020343763
+  },
+  {
+   "epoch": 6,
+   "val_qwk": 0.5990660060367903
+  }
+ ],
+ "seconds": 112,
+ "cuda_visible_devices": "9",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "init_checkpoint_sha256": "dbe43d43468548180c6e2ca9c3a21ae022d2b7948fd79ab12611fd878888b08d",
+ "train": 25,
+ "validation": 275,
+ "test": 277,
+ "draw_seed": 20261212
+}

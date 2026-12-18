@@ -1,0 +1,15 @@
+# E122 amendment 6 (decision 60_ai_lesion_and_clinical_record_combination_amendment, 2026-11-19): fixed before analysis.
+run_id: brset_clinical_record_combination_v05
+base_config: configs/brset_rule_error_audit_measurement_enhanced_locked.yaml   # v03 data, AI outputs and lesion features
+decision: referable_icdr
+features: {lesions: [microaneurysm, hemorrhage, hard_exudate, cotton_wool_spot], terms: [log1p_count, log1p_area_x1e4], clinical_label_file: resources/datasets/public_dr/brset/label_brset.csv}
+feature_model: standardized_logistic_C1
+oof: patient_groupkfold_5_on_development
+candidates: [K1, K3, K4, K5, K7]
+reference: K0
+override_grid_percentiles: [1, 99]
+primary: {metric: accuracy, threshold_rule: max_development_oof_accuracy}
+key_secondary: {metric: balanced_accuracy, threshold_rule: max_development_oof_balanced_accuracy}
+tie_break: table_order
+bootstrap: 2000
+seed: 20261119

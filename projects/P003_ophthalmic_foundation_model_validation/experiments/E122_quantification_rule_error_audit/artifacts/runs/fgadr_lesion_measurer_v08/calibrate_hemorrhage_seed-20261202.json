@@ -1,0 +1,9 @@
+{
+ "target": "hemorrhage",
+ "seed": 20261202,
+ "threshold": 0.9,
+ "pooled_pixel_dice": 0.5050895187758733,
+ "threshold_is_grid_boundary": false,
+ "validation_images": 275,
+ "checkpoint_sha256": "ceb570fc39875c081d520ae7d0bcc9d45fd2992171e41b95905401099bb14445"
+}

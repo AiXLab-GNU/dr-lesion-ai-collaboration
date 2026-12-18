@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the manuscript."
+title: "Image AI and lesion-based model collaboration for diabetic retinopathy grading"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+authors:
+  - family-names: Kim
+    given-names: Jin Hyun
+    affiliation: Gyeongsang National University
+    orcid: "https://orcid.org/0000-0002-2308-1638"
+  - family-names: Han
+    given-names: Yong Seop
+    affiliation: Changwon Hanmaeum Hospital
+    orcid: "https://orcid.org/0000-0002-9447-7728"
+  - family-names: Choi
+    given-names: Hyonyoung
+    affiliation: University of Pennsylvania
+  - family-names: Lee
+    given-names: Seongjin
+    affiliation: Gyeongsang National University
+  - family-names: Jang
+    given-names: Kuk Jin
+    affiliation: Hongik University
+  - family-names: Lee
+    given-names: Insup
+    affiliation: University of Pennsylvania
+preferred-citation:
+  type: article
+  title: "Comparison and collaboration of an image AI and a lesion-based model for diabetic retinopathy grading"
+  journal: "Translational Vision Science & Technology"
+  status: submitted
+  authors:
+    - family-names: Kim
+      given-names: Jin Hyun
+    - family-names: Han
+      given-names: Yong Seop
+    - family-names: Choi
+      given-names: Hyonyoung
+    - family-names: Lee
+      given-names: Seongjin
+    - family-names: Jang
+      given-names: Kuk Jin
+    - family-names: Lee
+      given-names: Insup

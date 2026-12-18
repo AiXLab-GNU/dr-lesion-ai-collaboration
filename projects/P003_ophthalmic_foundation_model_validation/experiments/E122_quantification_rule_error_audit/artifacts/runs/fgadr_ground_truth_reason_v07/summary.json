@@ -1,0 +1,900 @@
+{
+ "exploratory": true,
+ "images": 1842,
+ "grade_counts": {
+  "0": 101,
+  "1": 212,
+  "2": 595,
+  "3": 647,
+  "4": 287
+ },
+ "ai_thresholds": {
+  "referable": 1.5911942685994518,
+  "any_dr": 0.724917542932831
+ },
+ "e049_cutpoints": [
+  0.724917542932831,
+  1.0574080986620622,
+  2.8132612615253723,
+  3.8397168121680396
+ ],
+ "referable": {
+  "ai": {
+   "auroc_expected_grade": 0.9020314390369784,
+   "sensitivity": 0.8528449967298888,
+   "specificity": 0.19488817891373802,
+   "errors": 286,
+   "false_negatives": 225,
+   "false_positives": 61,
+   "reference_positive_share": 0.8300760043431054,
+   "native_e049_cutpoint": {
+    "sensitivity": 0.9424460431654677,
+    "specificity": 0.4952076677316294
+   }
+  },
+  "sources": {
+   "gt_full": {
+    "all": {
+     "images": 1842,
+     "support": 1520,
+     "oppose": 322,
+     "ai_accuracy_support": 0.9769736842105263,
+     "ai_accuracy_oppose": 0.2204968944099379,
+     "validity_difference": 0.7564767898005884,
+     "false_reassurance": 0.12237762237762238,
+     "false_alarm": 0.04562982005141388,
+     "ci": [
+      0.7100275311299984,
+      0.8011624261456899
+     ]
+    },
+    "ai_positive": {
+     "images": 1365,
+     "support": 1318,
+     "oppose": 47,
+     "ai_accuracy_support": 0.9779969650986343,
+     "ai_accuracy_oppose": 0.3191489361702128,
+     "validity_difference": 0.6588480289284215,
+     "false_reassurance": 0.47540983606557374,
+     "false_alarm": 0.011503067484662576,
+     "ci": [
+      0.5182149430622451,
+      0.7891669635097511
+     ]
+    },
+    "ai_negative": {
+     "images": 477,
+     "support": 202,
+     "oppose": 275,
+     "ai_accuracy_support": 0.9702970297029703,
+     "ai_accuracy_oppose": 0.20363636363636364,
+     "validity_difference": 0.7666606660666067,
+     "false_reassurance": 0.02666666666666667,
+     "false_alarm": 0.2222222222222222,
+     "ci": [
+      0.7117069467277655,
+      0.8172658828271583
+     ]
+    },
+    "phi_rule_error_ai_error": 0.11935097416245086,
+    "rule_vs_reference": {
+     "sensitivity": 0.9862655330281229,
+     "specificity": 0.7284345047923323,
+     "kappa": 0.7779536692709221,
+     "rule_positive_share": 0.8648208469055375
+    },
+    "lesions_and_thresholds": {
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0,
+     "soft_exudate": 0.0,
+     "irma": 0.0,
+     "neovascularization": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.8894388066945909,
+     "auroc_A2": 0.9660618944037966,
+     "delta": 0.07662308770920578,
+     "delta_ci": [
+      0.0597997039597548,
+      0.09518068691635795
+     ]
+    },
+    "phi_flag": false
+   },
+   "gt_v02": {
+    "all": {
+     "images": 1842,
+     "support": 1524,
+     "oppose": 318,
+     "ai_accuracy_support": 0.9698162729658792,
+     "ai_accuracy_oppose": 0.24528301886792453,
+     "validity_difference": 0.7245332540979548,
+     "false_reassurance": 0.16083916083916083,
+     "false_alarm": 0.05012853470437018,
+     "ci": [
+      0.6753962520531408,
+      0.7715600998764965
+     ]
+    },
+    "ai_positive": {
+     "images": 1365,
+     "support": 1306,
+     "oppose": 59,
+     "ai_accuracy_support": 0.9777947932618682,
+     "ai_accuracy_oppose": 0.4576271186440678,
+     "validity_difference": 0.5201676746178004,
+     "false_reassurance": 0.47540983606557374,
+     "false_alarm": 0.020705521472392636,
+     "ci": [
+      0.391371429338824,
+      0.6426970366595243
+     ]
+    },
+    "ai_negative": {
+     "images": 477,
+     "support": 218,
+     "oppose": 259,
+     "ai_accuracy_support": 0.9220183486238532,
+     "ai_accuracy_oppose": 0.1969111969111969,
+     "validity_difference": 0.7251071517126564,
+     "false_reassurance": 0.07555555555555556,
+     "false_alarm": 0.20238095238095238,
+     "ci": [
+      0.6634873446446027,
+      0.7830137700300486
+     ]
+    },
+    "phi_rule_error_ai_error": 0.160012789944125,
+    "rule_vs_reference": {
+     "sensitivity": 0.9712230215827338,
+     "specificity": 0.744408945686901,
+     "kappa": 0.749930477852543,
+     "rule_positive_share": 0.8496199782844734
+    },
+    "lesions_and_thresholds": {
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.8894388066945909,
+     "auroc_A2": 0.9581340895608248,
+     "delta": 0.06869528286623394,
+     "delta_ci": [
+      0.05276866989684483,
+      0.08602354967471315
+     ]
+    },
+    "phi_flag": false
+   },
+   "gt_v03": {
+    "all": {
+     "images": 1842,
+     "support": 1517,
+     "oppose": 325,
+     "ai_accuracy_support": 0.976928147659855,
+     "ai_accuracy_oppose": 0.2276923076923077,
+     "validity_difference": 0.7492358399675474,
+     "false_reassurance": 0.12237762237762238,
+     "false_alarm": 0.04755784061696658,
+     "ci": [
+      0.7024852726223372,
+      0.7935560223068945
+     ]
+    },
+    "ai_positive": {
+     "images": 1365,
+     "support": 1315,
+     "oppose": 50,
+     "ai_accuracy_support": 0.9779467680608365,
+     "ai_accuracy_oppose": 0.36,
+     "validity_difference": 0.6179467680608365,
+     "false_reassurance": 0.47540983606557374,
+     "false_alarm": 0.013803680981595092,
+     "ci": [
+      0.48033894382392794,
+      0.7527299525870954
+     ]
+    },
+    "ai_negative": {
+     "images": 477,
+     "support": 202,
+     "oppose": 275,
+     "ai_accuracy_support": 0.9702970297029703,
+     "ai_accuracy_oppose": 0.20363636363636364,
+     "validity_difference": 0.7666606660666067,
+     "false_reassurance": 0.02666666666666667,
+     "false_alarm": 0.2222222222222222,
+     "ci": [
+      0.7117069467277655,
+      0.8172658828271583
+     ]
+    },
+    "phi_rule_error_ai_error": 0.11483961283036616,
+    "rule_vs_reference": {
+     "sensitivity": 0.9843034663178548,
+     "specificity": 0.7284345047923323,
+     "kappa": 0.7726126811766545,
+     "rule_positive_share": 0.8631921824104235
+    },
+    "lesions_and_thresholds": {
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0,
+     "soft_exudate": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.8894388066945909,
+     "auroc_A2": 0.965616966580977,
+     "delta": 0.0761781598863861,
+     "delta_ci": [
+      0.05948617150152016,
+      0.09492419381140846
+     ]
+    },
+    "phi_flag": false
+   },
+   "auto_v02": {
+    "all": {
+     "images": 1842,
+     "support": 1442,
+     "oppose": 400,
+     "ai_accuracy_support": 0.9223300970873787,
+     "ai_accuracy_oppose": 0.565,
+     "validity_difference": 0.35733009708737873,
+     "false_reassurance": 0.3916083916083916,
+     "false_alarm": 0.14524421593830333,
+     "ci": [
+      0.3096342343476328,
+      0.40649465168829835
+     ]
+    },
+    "ai_positive": {
+     "images": 1365,
+     "support": 1281,
+     "oppose": 84,
+     "ai_accuracy_support": 0.9656518345042935,
+     "ai_accuracy_oppose": 0.7976190476190477,
+     "validity_difference": 0.1680327868852458,
+     "false_reassurance": 0.7213114754098361,
+     "false_alarm": 0.05138036809815951,
+     "ci": [
+      0.08359648971303948,
+      0.2556960170452525
+     ]
+    },
+    "ai_negative": {
+     "images": 477,
+     "support": 161,
+     "oppose": 316,
+     "ai_accuracy_support": 0.577639751552795,
+     "ai_accuracy_oppose": 0.5031645569620253,
+     "validity_difference": 0.07447519459076968,
+     "false_reassurance": 0.3022222222222222,
+     "false_alarm": 0.6309523809523809,
+     "ci": [
+      -0.020903109355916112,
+      0.1726857875867617
+     ]
+    },
+    "phi_rule_error_ai_error": 0.2305064599649862,
+    "rule_vs_reference": {
+     "sensitivity": 0.9117069980379333,
+     "specificity": 0.3514376996805112,
+     "kappa": 0.2880272074614679,
+     "rule_positive_share": 0.8669923995656895
+    },
+    "lesions_and_thresholds": {
+     "hemorrhage": 5.089230865853198,
+     "hard_exudate": 22.949430057455533
+    },
+    "error_detection": {
+     "auroc_A0": 0.8894388066945909,
+     "auroc_A2": 0.8934746166429971,
+     "delta": 0.004035809948406244,
+     "delta_ci": [
+      -0.0014665519585750823,
+      0.009997024795395418
+     ]
+    },
+    "phi_flag": false
+   },
+   "auto_v03": {
+    "all": {
+     "images": 1842,
+     "support": 1485,
+     "oppose": 357,
+     "ai_accuracy_support": 0.9245791245791246,
+     "ai_accuracy_oppose": 0.5126050420168067,
+     "validity_difference": 0.41197408256231793,
+     "false_reassurance": 0.3916083916083916,
+     "false_alarm": 0.11760925449871465,
+     "ci": [
+      0.35822873650432896,
+      0.46447208940180285
+     ]
+    },
+    "ai_positive": {
+     "images": 1365,
+     "support": 1295,
+     "oppose": 70,
+     "ai_accuracy_support": 0.9621621621621622,
+     "ai_accuracy_oppose": 0.8285714285714286,
+     "validity_difference": 0.1335907335907336,
+     "false_reassurance": 0.8032786885245902,
+     "false_alarm": 0.04447852760736196,
+     "ci": [
+      0.049190077913467994,
+      0.23071546910885707
+     ]
+    },
+    "ai_negative": {
+     "images": 477,
+     "support": 190,
+     "oppose": 287,
+     "ai_accuracy_support": 0.6684210526315789,
+     "ai_accuracy_oppose": 0.4355400696864111,
+     "validity_difference": 0.2328809829451678,
+     "false_reassurance": 0.28,
+     "false_alarm": 0.49603174603174605,
+     "ci": [
+      0.14271520454070308,
+      0.3171632285620674
+     ]
+    },
+    "phi_rule_error_ai_error": 0.27057074856683755,
+    "rule_vs_reference": {
+     "sensitivity": 0.920863309352518,
+     "specificity": 0.4440894568690096,
+     "kappa": 0.39130015929096484,
+     "rule_positive_share": 0.8588490770901195
+    },
+    "lesions_and_thresholds": {
+     "hemorrhage": 0.7733581857172318,
+     "hard_exudate": 3.7411853812927176,
+     "cotton_wool_spot": 0.7753022207312296
+    },
+    "error_detection": {
+     "auroc_A0": 0.8894388066945909,
+     "auroc_A2": 0.8996227101946894,
+     "delta": 0.010183903500098568,
+     "delta_ci": [
+      0.0028834026728527667,
+      0.01789970375896155
+     ]
+    },
+    "phi_flag": false
+   }
+  },
+  "comparisons": {
+   "gt_full_minus_auto_v02": {
+    "difference": 0.3991466927132097,
+    "ci": [
+     0.3469143085749884,
+     0.44848299550821413
+    ],
+    "supported": true
+   },
+   "gt_v02_minus_auto_v02": {
+    "difference": 0.36720315701057604,
+    "ci": [
+     0.3114098984163761,
+     0.41913841460883705
+    ],
+    "supported": true
+   },
+   "gt_full_minus_gt_v02": {
+    "difference": 0.03194353570263364,
+    "ci": [
+     0.012298121120185124,
+     0.05523306161759488
+    ],
+    "supported": true
+   },
+   "gt_full_minus_auto_v03": {
+    "difference": 0.3445027072382705,
+    "ci": [
+     0.2947603312500841,
+     0.4009166844382012
+    ],
+    "supported": true
+   },
+   "gt_v03_minus_auto_v03": {
+    "difference": 0.33726175740522946,
+    "ci": [
+     0.28748787686965965,
+     0.3923517597995375
+    ],
+    "supported": true
+   },
+   "gt_full_minus_gt_v03": {
+    "difference": 0.007240949833041022,
+    "ci": [
+     0.0,
+     0.016611594178108632
+    ],
+    "supported": false
+   }
+  },
+  "reading": {
+   "gt_full_valid_reason": true,
+   "measurement_is_bottleneck_v02": true,
+   "measurement_is_bottleneck_v03": true,
+   "out_of_range_lesions_add_v02": true
+  }
+ },
+ "any_dr": {
+  "ai": {
+   "auroc_expected_grade": 0.903350185679108,
+   "sensitivity": 0.961516369902355,
+   "specificity": 0.504950495049505,
+   "errors": 118,
+   "false_negatives": 67,
+   "false_positives": 51,
+   "reference_positive_share": 0.9451682953311618
+  },
+  "sources": {
+   "gt_full": {
+    "all": {
+     "images": 1842,
+     "support": 1714,
+     "oppose": 128,
+     "ai_accuracy_support": 0.9947491248541424,
+     "ai_accuracy_oppose": 0.1484375,
+     "validity_difference": 0.8463116248541424,
+     "false_reassurance": 0.07627118644067797,
+     "false_alarm": 0.011020881670533642,
+     "ci": [
+      0.7823270716403199,
+      0.9078576365424892
+     ]
+    },
+    "ai_positive": {
+     "images": 1725,
+     "support": 1668,
+     "oppose": 57,
+     "ai_accuracy_support": 0.9946043165467626,
+     "ai_accuracy_oppose": 0.2631578947368421,
+     "validity_difference": 0.7314464218099206,
+     "false_reassurance": 0.17647058823529413,
+     "false_alarm": 0.008960573476702509,
+     "ci": [
+      0.6123057152311385,
+      0.8458695536978417
+     ]
+    },
+    "ai_negative": {
+     "images": 117,
+     "support": 46,
+     "oppose": 71,
+     "ai_accuracy_support": 1.0,
+     "ai_accuracy_oppose": 0.056338028169014086,
+     "validity_difference": 0.9436619718309859,
+     "false_reassurance": 0.0,
+     "false_alarm": 0.08,
+     "ci": [
+      0.8813559322033898,
+      0.9875076219512195
+     ]
+    },
+    "phi_rule_error_ai_error": 0.13058536938497708,
+    "rule_vs_reference": {
+     "sensitivity": 0.9913842619184376,
+     "specificity": 0.8712871287128713,
+     "kappa": 0.8546999397118564,
+     "rule_positive_share": 0.9440825190010858
+    },
+    "lesions_and_thresholds": {
+     "microaneurysm": 0.0,
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0,
+     "soft_exudate": 0.0,
+     "irma": 0.0,
+     "neovascularization": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.9155737543749262,
+     "auroc_A2": 0.9825101262338275,
+     "delta": 0.06693637185890133,
+     "delta_ci": [
+      0.04398144060435509,
+      0.09269053684633353
+     ]
+    },
+    "phi_flag": false
+   },
+   "gt_v02": {
+    "all": {
+     "images": 1842,
+     "support": 1706,
+     "oppose": 136,
+     "ai_accuracy_support": 0.9941383352872216,
+     "ai_accuracy_oppose": 0.20588235294117646,
+     "validity_difference": 0.7882559823460451,
+     "false_reassurance": 0.0847457627118644,
+     "false_alarm": 0.016241299303944315,
+     "ci": [
+      0.7207070874555727,
+      0.8568519302043932
+     ]
+    },
+    "ai_positive": {
+     "images": 1725,
+     "support": 1658,
+     "oppose": 67,
+     "ai_accuracy_support": 0.9951749095295537,
+     "ai_accuracy_oppose": 0.3582089552238806,
+     "validity_difference": 0.6369659543056732,
+     "false_reassurance": 0.1568627450980392,
+     "false_alarm": 0.014336917562724014,
+     "ci": [
+      0.5235272640680803,
+      0.7533279273352854
+     ]
+    },
+    "ai_negative": {
+     "images": 117,
+     "support": 48,
+     "oppose": 69,
+     "ai_accuracy_support": 0.9583333333333334,
+     "ai_accuracy_oppose": 0.057971014492753624,
+     "validity_difference": 0.9003623188405797,
+     "false_reassurance": 0.029850746268656716,
+     "false_alarm": 0.08,
+     "ci": [
+      0.811856779823552,
+      0.9710248447204968
+     ]
+    },
+    "phi_rule_error_ai_error": 0.11800989891475744,
+    "rule_vs_reference": {
+     "sensitivity": 0.9850660539919587,
+     "specificity": 0.8811881188118812,
+     "kappa": 0.8131656354599858,
+     "rule_positive_share": 0.9375678610206297
+    },
+    "lesions_and_thresholds": {
+     "microaneurysm": 0.0,
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.9155737543749262,
+     "auroc_A2": 0.979383774430768,
+     "delta": 0.0638100200558418,
+     "delta_ci": [
+      0.04059717473756755,
+      0.09010241016320401
+     ]
+    },
+    "phi_flag": false
+   },
+   "gt_v03": {
+    "all": {
+     "images": 1842,
+     "support": 1712,
+     "oppose": 130,
+     "ai_accuracy_support": 0.9947429906542056,
+     "ai_accuracy_oppose": 0.16153846153846155,
+     "validity_difference": 0.833204529115744,
+     "false_reassurance": 0.07627118644067797,
+     "false_alarm": 0.012180974477958236,
+     "ci": [
+      0.765072663502675,
+      0.8954597747365044
+     ]
+    },
+    "ai_positive": {
+     "images": 1725,
+     "support": 1666,
+     "oppose": 59,
+     "ai_accuracy_support": 0.9945978391356542,
+     "ai_accuracy_oppose": 0.288135593220339,
+     "validity_difference": 0.7064622459153153,
+     "false_reassurance": 0.17647058823529413,
+     "false_alarm": 0.01015531660692951,
+     "ci": [
+      0.5896087234213083,
+      0.8224291429632937
+     ]
+    },
+    "ai_negative": {
+     "images": 117,
+     "support": 46,
+     "oppose": 71,
+     "ai_accuracy_support": 1.0,
+     "ai_accuracy_oppose": 0.056338028169014086,
+     "validity_difference": 0.9436619718309859,
+     "false_reassurance": 0.0,
+     "false_alarm": 0.08,
+     "ci": [
+      0.8813559322033898,
+      0.9875076219512195
+     ]
+    },
+    "phi_rule_error_ai_error": 0.12398285085563336,
+    "rule_vs_reference": {
+     "sensitivity": 0.9902354968408961,
+     "specificity": 0.8712871287128713,
+     "kappa": 0.84574672986417,
+     "rule_positive_share": 0.9429967426710097
+    },
+    "lesions_and_thresholds": {
+     "microaneurysm": 0.0,
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0,
+     "soft_exudate": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.9155737543749262,
+     "auroc_A2": 0.9826772582484565,
+     "delta": 0.06710350387353037,
+     "delta_ci": [
+      0.04420136288806268,
+      0.09275154038488655
+     ]
+    },
+    "phi_flag": false
+   },
+   "auto_v02": {
+    "all": {
+     "images": 1842,
+     "support": 1686,
+     "oppose": 156,
+     "ai_accuracy_support": 0.968564650059312,
+     "ai_accuracy_oppose": 0.5833333333333334,
+     "validity_difference": 0.38523131672597866,
+     "false_reassurance": 0.4491525423728814,
+     "false_alarm": 0.05278422273781903,
+     "ci": [
+      0.3084356304406695,
+      0.464880478814014
+     ]
+    },
+    "ai_positive": {
+     "images": 1725,
+     "support": 1669,
+     "oppose": 56,
+     "ai_accuracy_support": 0.9742360695026963,
+     "ai_accuracy_oppose": 0.8571428571428571,
+     "validity_difference": 0.11709321235983916,
+     "false_reassurance": 0.8431372549019608,
+     "false_alarm": 0.02867383512544803,
+     "ci": [
+      0.03006441252313933,
+      0.21470126672719345
+     ]
+    },
+    "ai_negative": {
+     "images": 117,
+     "support": 17,
+     "oppose": 100,
+     "ai_accuracy_support": 0.4117647058823529,
+     "ai_accuracy_oppose": 0.43,
+     "validity_difference": -0.018235294117647072,
+     "false_reassurance": 0.14925373134328357,
+     "false_alarm": 0.86,
+     "ci": [
+      -0.2690316541865214,
+      0.24902681382944541
+     ]
+    },
+    "phi_rule_error_ai_error": 0.3615417708786822,
+    "rule_vs_reference": {
+     "sensitivity": 0.9666858127512924,
+     "specificity": 0.14851485148514854,
+     "kappa": 0.13250174972691187,
+     "rule_positive_share": 0.9603691639522258
+    },
+    "lesions_and_thresholds": {
+     "microaneurysm": 30.673568982114393,
+     "hemorrhage": 7.6475601999441185,
+     "hard_exudate": 39.67213040141919
+    },
+    "error_detection": {
+     "auroc_A0": 0.9155737543749262,
+     "auroc_A2": 0.917136930276456,
+     "delta": 0.0015631759015298785,
+     "delta_ci": [
+      -0.00591605436018848,
+      0.008912209963369565
+     ]
+    },
+    "phi_flag": false
+   },
+   "auto_v03": {
+    "all": {
+     "images": 1842,
+     "support": 1722,
+     "oppose": 120,
+     "ai_accuracy_support": 0.9692218350754936,
+     "ai_accuracy_oppose": 0.4583333333333333,
+     "validity_difference": 0.5108885017421603,
+     "false_reassurance": 0.4491525423728814,
+     "false_alarm": 0.031902552204176336,
+     "ci": [
+      0.4217155861317079,
+      0.6036209215753363
+     ]
+    },
+    "ai_positive": {
+     "images": 1725,
+     "support": 1713,
+     "oppose": 12,
+     "ai_accuracy_support": 0.9719789842381786,
+     "ai_accuracy_oppose": 0.75,
+     "validity_difference": 0.22197898423817863,
+     "false_reassurance": 0.9411764705882353,
+     "false_alarm": 0.005376344086021506,
+     "ci": [
+      -0.028692188061338303,
+      0.4786452465029189
+     ]
+    },
+    "ai_negative": {
+     "images": 117,
+     "support": 9,
+     "oppose": 108,
+     "ai_accuracy_support": 0.4444444444444444,
+     "ai_accuracy_oppose": 0.42592592592592593,
+     "validity_difference": 0.01851851851851849,
+     "false_reassurance": 0.07462686567164178,
+     "false_alarm": 0.92,
+     "ci": [
+      -0.32882538501804565,
+      0.3845595472440945
+     ]
+    },
+    "phi_rule_error_ai_error": 0.4348801102983428,
+    "rule_vs_reference": {
+     "sensitivity": 0.9919586444572085,
+     "specificity": 0.06930693069306926,
+     "kappa": 0.09772226304188092,
+     "rule_positive_share": 0.988599348534202
+    },
+    "lesions_and_thresholds": {
+     "microaneurysm": 0.0,
+     "hemorrhage": 0.0,
+     "hard_exudate": 0.0,
+     "cotton_wool_spot": 0.0
+    },
+    "error_detection": {
+     "auroc_A0": 0.9155737543749262,
+     "auroc_A2": 0.9205188957489481,
+     "delta": 0.004945141374021911,
+     "delta_ci": [
+      -0.0026233465427002306,
+      0.013408374692020917
+     ]
+    },
+    "phi_flag": true
+   }
+  },
+  "comparisons": {
+   "gt_full_minus_auto_v02": {
+    "difference": 0.4610803081281637,
+    "ci": [
+     0.3754979327048877,
+     0.5470469314940969
+    ],
+    "supported": true
+   },
+   "gt_v02_minus_auto_v02": {
+    "difference": 0.40302466562006645,
+    "ci": [
+     0.3175606195315979,
+     0.4947056210462559
+    ],
+    "supported": true
+   },
+   "gt_full_minus_gt_v02": {
+    "difference": 0.05805564250809725,
+    "ci": [
+     0.024078741008208004,
+     0.09757106984645053
+    ],
+    "supported": true
+   },
+   "gt_full_minus_auto_v03": {
+    "difference": 0.3354231231119821,
+    "ci": [
+     0.24218878017823506,
+     0.43099007990614663
+    ],
+    "supported": true
+   },
+   "gt_v03_minus_auto_v03": {
+    "difference": 0.3223160273735838,
+    "ci": [
+     0.2272958110122036,
+     0.4180652960403087
+    ],
+    "supported": true
+   },
+   "gt_full_minus_gt_v03": {
+    "difference": 0.0131070957383983,
+    "ci": [
+     0.0,
+     0.03492137532134729
+    ],
+    "supported": false
+   }
+  },
+  "reading": {
+   "gt_full_valid_reason": true,
+   "measurement_is_bottleneck_v02": true,
+   "measurement_is_bottleneck_v03": true,
+   "out_of_range_lesions_add_v02": true
+  }
+ },
+ "measurement_agreement": [
+  {
+   "lesion": "microaneurysm",
+   "auto": "v02",
+   "gt_presence": 0.7730727470141151,
+   "auto_presence": 0.998914223669924,
+   "sensitivity": 0.9992977528089888,
+   "specificity": 0.0023923444976076554,
+   "kappa_presence": 0.0026063256508040977,
+   "spearman_count": 0.1908783488998476
+  },
+  {
+   "lesion": "microaneurysm",
+   "auto": "v03",
+   "gt_presence": 0.7730727470141151,
+   "auto_presence": 0.9804560260586319,
+   "sensitivity": 0.9824438202247191,
+   "specificity": 0.02631578947368421,
+   "kappa_presence": 0.012935204894240937,
+   "spearman_count": 0.36737276625045584
+  },
+  {
+   "lesion": "hemorrhage",
+   "auto": "v02",
+   "gt_presence": 0.7904451682953312,
+   "auto_presence": 0.9864277958740499,
+   "sensitivity": 0.992445054945055,
+   "specificity": 0.03626943005181347,
+   "kappa_presence": 0.043748525947392425,
+   "spearman_count": 0.5544833359659623
+  },
+  {
+   "lesion": "hemorrhage",
+   "auto": "v03",
+   "gt_presence": 0.7904451682953312,
+   "auto_presence": 0.7117263843648208,
+   "sensitivity": 0.8063186813186813,
+   "specificity": 0.6450777202072538,
+   "kappa_presence": 0.39664723237193766,
+   "spearman_count": 0.6919433934598612
+  },
+  {
+   "lesion": "hard_exudate",
+   "auto": "v02",
+   "gt_presence": 0.6943539630836048,
+   "auto_presence": 0.9864277958740499,
+   "sensitivity": 0.9937451133698202,
+   "specificity": 0.03019538188277087,
+   "kappa_presence": 0.03268224155549182,
+   "spearman_count": 0.6252282988203377
+  },
+  {
+   "lesion": "hard_exudate",
+   "auto": "v03",
+   "gt_presence": 0.6943539630836048,
+   "auto_presence": 0.8713355048859935,
+   "sensitivity": 0.9530883502736512,
+   "specificity": 0.31438721136767317,
+   "kappa_presence": 0.31921262113234183,
+   "spearman_count": 0.7776428434351508
+  },
+  {
+   "lesion": "soft_exudate",
+   "auto": "v03",
+   "gt_presence": 0.34039087947882735,
+   "auto_presence": 0.5591748099891423,
+   "sensitivity": 0.7511961722488039,
+   "specificity": 0.5399176954732511,
+   "kappa_presence": 0.25193147234935886,
+   "spearman_count": 0.3268756426152123
+  }
+ ]
+}

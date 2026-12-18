@@ -1,0 +1,54 @@
+# E122 amendment 4 (decision 60_measurement_enhancement_step1, 2026-11-17): amendment-1 analysis on the enhanced measurement.
+# Same AI outputs, split, recalibrated AI threshold and grids; lesions re-measured (4 targets, BRSET-selected settings).
+run_id: brset_rule_error_audit_v03_measurement_enhanced
+inference_run: brset_rule_error_audit_v01  # same frozen AI outputs and cut-points; lesions come from lesion_features_file
+row_level_dir: work/e122_brset
+brset_root: resources/datasets/public_dr/brset
+split:
+  seed: 20261116
+  fractions: {development: 0.5, confirmation: 0.5}
+  stratify: [patient_max_icdr, camera]
+overlap_audit:
+  e049_manifest: studies/diabetic_retinopathy/experiments/E049_sota_accuracy_first_dr_grading/artifacts/runs/sota_accuracy_first_dr_grading_v01/grading_manifest.csv
+  dhash64_maximum_hamming_distance_reported_only: 4
+  near_duplicate_rule: top-50 by 32px retinal-field correlation, re-compared at 128px, duplicate if >= 0.995 (decision 60, 2026-11-16)
+ai:
+  checkpoint_run: studies/diabetic_retinopathy/experiments/E049_sota_accuracy_first_dr_grading/artifacts/runs/sota_accuracy_first_dr_grading_v01
+  track: universal
+  tta: horizontal_flip_mean
+  decoding: expected_grade
+  decision_threshold: youden_development  # Youden J vs ICDR >= min_grade on the development half, locked with the auditors
+  primary_decision_min_grade: 2
+  secondary_decision_min_grade: 1
+lesions:
+  generator_run: studies/diabetic_retinopathy/experiments/E109_jichi_any_dr_algorithm_assisted_validation/artifacts/runs/jichi_known_lesion_candidate_generator_v02
+  inference_size: 1280
+  mask: two_seed_intersection_within_fov
+  targets:
+    microaneurysm: {seeds: [109031, 109032], thresholds: [0.90, 0.90]}
+    hemorrhage: {seeds: [109031, 109032], thresholds: [0.90, 0.90]}
+    hard_exudate: {seeds: [109031, 109032], thresholds: [0.90, 0.85]}
+  hemifield_split: fov_centroid_row
+analysis:
+  rule_percentile_grid: [0, 90, 95, 97.5]  # 0 = guideline presence
+  cv_folds: 5
+  c_grid: [0.01, 0.1, 1.0, 10.0]
+  bootstrap: 2000
+  slope_bootstrap: 1000
+  review_budgets: [0.05, 0.10]
+  random_null_draws: 2000
+  noise_sigma_grid: [0, 0.25, 0.5, 1, 2]
+  noise_repeats: 20
+  noninferiority_margin: 0.01
+confidence_hypothesis:
+  strata: ai_side_x_development_quintiles_of_abs_distance_to_ai_threshold
+  primary_statistic: mantel_haenszel_or_ai_correct_rule_agree_vs_disagree
+  co_primary_statistic: delta_aurc_A2_minus_A0
+  selective_risk_targets: [0.01, 0.02, 0.05]
+lesion_features_file: brset_lesion_features_enhanced.csv
+measurement_run: brset_measurement_enhanced_v01
+analysis_lesions: [microaneurysm, hemorrhage, hard_exudate, cotton_wool_spot]
+rule_lesions:
+  referable_icdr: [hemorrhage, hard_exudate, cotton_wool_spot]
+  any_dr_icdr: [microaneurysm, hemorrhage, hard_exudate, cotton_wool_spot]
+  referable_sdrg: [hemorrhage, hard_exudate, cotton_wool_spot]

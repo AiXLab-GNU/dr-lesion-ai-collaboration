@@ -1,0 +1,52 @@
+# E122 amendment 8 (decision 60_fgadr_trained_lesion_measurer_amendment, 2026-12-01): fixed before splitting and training.
+run_id: fgadr_lesion_measurer_v08
+reference_run: fgadr_ground_truth_reason_v07      # amendment-7 row-level AI, GT, auto v02/v03 features (same /tmp dir)
+row_level_dir: work/e122_fgadr
+model_dir: work/e122_fgadr/measurer_v08   # FGADR-derived weights stay outside the repository
+pretrained_weights: projects/P003_ophthalmic_foundation_model_validation/resources/models/torchvision_vgg16_features_imagenet1k_v1.pth
+split:
+  seed: 20261202
+  fractions: {train: 0.70, validation: 0.15, test: 0.15}
+  stratify: grade
+  near_duplicate: {coarse_px: 32, top_k: 50, fine_px: 128, min_correlation: 0.995}
+targets:   # FGADR mask folder (missing file = empty mask) and positive pixel weight
+  microaneurysm: {folder: Microaneurysms_Masks, positive_pixel_weight: 30.0}
+  hemorrhage: {folder: Hemohedge_Masks, positive_pixel_weight: 12.0}
+  hard_exudate: {folder: HardExudate_Masks, positive_pixel_weight: 10.0}
+  soft_exudate: {folder: SoftExudate_Masks, positive_pixel_weight: 15.0}
+  irma: {folder: IRMA_Masks, positive_pixel_weight: 15.0}
+  neovascularization: {folder: Neovascularization_Masks, positive_pixel_weight: 15.0}
+training:
+  seeds: [20261202, 20261203]
+  epochs: 30
+  batch_size: 4
+  crop_size: 256
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  momentum: 0.93
+  positive_image_sampling_weight: 4.0
+  lesion_centered_crop_probability: 0.80
+  rotation_degrees: 20.0
+calibration:
+  inference_size: 1280
+  threshold_grid: [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  count_rule: validation_youden_j_for_gt_presence    # per lesion, on validation images only
+rules:
+  new_full: [hemorrhage, hard_exudate, soft_exudate, irma, neovascularization]
+  new_v03: [hemorrhage, hard_exudate, soft_exudate]
+  any_dr_new_full: [microaneurysm, hemorrhage, hard_exudate, soft_exudate, irma, neovascularization]
+  any_dr_new_v03: [microaneurysm, hemorrhage, hard_exudate, soft_exudate]
+comparisons_fgadr_test:
+  - [new_v03, auto_v03]
+  - [new_full, auto_v03]
+  - [new_v03, auto_v02]
+  - [gt_v03, new_v03]
+  - [gt_full, new_full]
+brset:
+  config: configs/brset_rule_error_audit_fgadr_measurer_locked.yaml
+  compare_runs: [brset_rule_error_audit_v02_recalibrated, brset_rule_error_audit_v03_measurement_enhanced]
+analysis:
+  bootstrap: 2000
+  cv_folds: 5
+  C: 1.0
+  seed: 20261202

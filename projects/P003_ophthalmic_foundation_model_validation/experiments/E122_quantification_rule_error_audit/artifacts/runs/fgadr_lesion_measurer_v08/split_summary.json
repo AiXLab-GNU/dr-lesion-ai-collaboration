@@ -1,0 +1,65 @@
+{
+ "images": 1842,
+ "near_duplicate_pairs": 17,
+ "groups": 1825,
+ "split_images": {
+  "train": 1290,
+  "test": 277,
+  "validation": 275
+ },
+ "split_grade": {
+  "test": {
+   "0": 15,
+   "1": 32,
+   "2": 90,
+   "3": 97,
+   "4": 43
+  },
+  "train": {
+   "0": 71,
+   "1": 149,
+   "2": 416,
+   "3": 453,
+   "4": 201
+  },
+  "validation": {
+   "0": 15,
+   "1": 31,
+   "2": 89,
+   "3": 97,
+   "4": 43
+  }
+ },
+ "positives": {
+  "microaneurysm": {
+   "test": 215,
+   "train": 1000,
+   "validation": 209
+  },
+  "hemorrhage": {
+   "test": 225,
+   "train": 1011,
+   "validation": 220
+  },
+  "hard_exudate": {
+   "test": 196,
+   "train": 909,
+   "validation": 174
+  },
+  "soft_exudate": {
+   "test": 95,
+   "train": 432,
+   "validation": 100
+  },
+  "irma": {
+   "test": 22,
+   "train": 118,
+   "validation": 19
+  },
+  "neovascularization": {
+   "test": 6,
+   "train": 36,
+   "validation": 7
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "seed": 20261204,
+ "best_epoch": 9,
+ "best_val_qwk": 0.7236701626577906,
+ "history": [
+  {
+   "epoch": 0,
+   "val_qwk": 0.6643764408082087
+  },
+  {
+   "epoch": 1,
+   "val_qwk": 0.6773093191431301
+  },
+  {
+   "epoch": 2,
+   "val_qwk": 0.6831386826477948
+  },
+  {
+   "epoch": 3,
+   "val_qwk": 0.6961325966850829
+  },
+  {
+   "epoch": 4,
+   "val_qwk": 0.6919833878681098
+  },
+  {
+   "epoch": 5,
+   "val_qwk": 0.7122208621640991
+  },
+  {
+   "epoch": 6,
+   "val_qwk": 0.7106627163171382
+  },
+  {
+   "epoch": 7,
+   "val_qwk": 0.696072222429187
+  },
+  {
+   "epoch": 8,
+   "val_qwk": 0.70703125
+  },
+  {
+   "epoch": 9,
+   "val_qwk": 0.7236701626577906
+  },
+  {
+   "epoch": 10,
+   "val_qwk": 0.7146125858037735
+  },
+  {
+   "epoch": 11,
+   "val_qwk": 0.707437813239861
+  },
+  {
+   "epoch": 12,
+   "val_qwk": 0.7195882205682117
+  },
+  {
+   "epoch": 13,
+   "val_qwk": 0.7063480374107076
+  },
+  {
+   "epoch": 14,
+   "val_qwk": 0.6987546280713565
+  }
+ ],
+ "seconds": 252,
+ "cuda_visible_devices": "6",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "init_checkpoint_sha256": "dbe43d43468548180c6e2ca9c3a21ae022d2b7948fd79ab12611fd878888b08d",
+ "train": 200,
+ "validation": 275,
+ "test": 277,
+ "draw_seed": 20261210
+}

@@ -1,0 +1,9 @@
+{
+ "target": "microaneurysm",
+ "seed": 20261202,
+ "threshold": 0.95,
+ "pooled_pixel_dice": 0.14558444313534247,
+ "threshold_is_grid_boundary": true,
+ "validation_images": 275,
+ "checkpoint_sha256": "311b53be3055d8cf5054ee1d4271aa5f646a8292eaedb735bc0e35f58fce2453"
+}

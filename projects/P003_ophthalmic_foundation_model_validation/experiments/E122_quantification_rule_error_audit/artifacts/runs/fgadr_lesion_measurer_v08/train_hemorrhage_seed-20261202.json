@@ -1,0 +1,12 @@
+{
+ "status": "VPHE_HED_STYLE_TRAINED_TEST_UNOPENED",
+ "checkpoint_sha256": "ceb570fc39875c081d520ae7d0bcc9d45fd2992171e41b95905401099bb14445",
+ "history": "work/e122_fgadr/measurer_v08/hemorrhage/model_seed-20261202.history.json",
+ "final_train_loss": 0.632618863839114,
+ "test_used_for_model_selection": false,
+ "target": "hemorrhage",
+ "seed": 20261202,
+ "minutes": 144.1,
+ "cuda_visible_devices": "3",
+ "gpu": "NVIDIA A100 80GB PCIe"
+}

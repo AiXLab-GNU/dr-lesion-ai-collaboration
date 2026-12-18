@@ -1,0 +1,48 @@
+{
+ "checks": {
+  "maples": {
+   "n": 162,
+   "expected_n": 162,
+   "grade_counts": {
+    "0": 31,
+    "1": 46,
+    "2": 69,
+    "3": 13,
+    "4": 3
+   },
+   "expected_grade_counts": {
+    "0": 31,
+    "1": 46,
+    "2": 69,
+    "3": 13,
+    "4": 3
+   }
+  },
+  "ddr": {
+   "n": 185,
+   "expected_n": 185,
+   "grade_counts": {
+    "1": 30,
+    "2": 120,
+    "3": 14,
+    "4": 21
+   },
+   "expected_grade_counts": {
+    "1": 30,
+    "2": 120,
+    "3": 14,
+    "4": 21
+   }
+  }
+ },
+ "missing_files": {
+  "image_path": 0,
+  "mask_microaneurysm": 0,
+  "mask_hemorrhage": 0,
+  "mask_hard_exudate": 0,
+  "mask_soft_exudate": 0,
+  "mask_neovascularization": 0
+ },
+ "maples_clusters": 138,
+ "config_sha256": "272a8d61ff00c7c0618d3d1af34f4ea6ff56191ece4713ff9b5bd673b09f36b2"
+}

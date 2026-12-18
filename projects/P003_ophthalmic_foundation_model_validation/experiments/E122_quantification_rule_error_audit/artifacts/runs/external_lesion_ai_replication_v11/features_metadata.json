@@ -1,0 +1,18 @@
+{
+ "images": 347,
+ "expert_presence_fraction": {
+  "maples": {
+   "microaneurysm": 0.9691358024691358,
+   "hemorrhage": 0.5802469135802469,
+   "hard_exudate": 0.5123456790123457,
+   "soft_exudate": 0.30864197530864196,
+   "neovascularization": 0.030864197530864196
+  },
+  "ddr": {
+   "microaneurysm": 0.745945945945946,
+   "hemorrhage": 0.7675675675675676,
+   "hard_exudate": 0.5783783783783784,
+   "soft_exudate": 0.43783783783783786
+  }
+ }
+}

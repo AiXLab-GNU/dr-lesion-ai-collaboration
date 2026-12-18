@@ -1,0 +1,28 @@
+FGADR test images 277; AI = mean of 3 seeds; lesion model = GT (6 lesions, count+area); combination = equal average
+
+[1] disagreeing images 108: combination = call of the more confident model 101 (0.935); combination = neither call 1
+
+[2] exactly one model right: 98 images
+  all                      right model surer  n  79  combination right  77
+  all                      wrong model surer  n  19  combination right   4
+  only AI right            right model surer  n  34  combination right  34
+  only AI right            wrong model surer  n  13  combination right   2
+  only lesion model right  right model surer  n  45  combination right  43
+  only lesion model right  wrong model surer  n   6  combination right   2
+
+  combination accuracy by confidence gap (right model - wrong model):
+                         images  combination_right
+group                                             
+wrong surer by >=0.2          5                  0
+wrong surer by 0.05-0.2       9                  2
+similar (|gap| < 0.05)       14                  9
+right surer by 0.05-0.2      26                 26
+right surer by >=0.2         44                 44
+
+  disagreeing, both wrong: 10 images, combination right 1
+
+[3] mean confidence (probability given to own call), all test images:
+  AI            right 0.831 (n 199)  wrong 0.661 (n 78)
+  lesion model  right 0.880 (n 203)  wrong 0.757 (n 74)
+  only AI right            AI 0.815  lesion model 0.730  (n 47)
+  only lesion model right  AI 0.645  lesion model 0.888  (n 51)

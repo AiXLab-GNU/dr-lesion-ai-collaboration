@@ -1,0 +1,17 @@
+                                                                        model       qwk       acc referable_auroc anydr_auroc cv_all_qwk cv_all_acc
+GT (6 lesions, count+area)         HGB {'learning_rate': 0.1, 'max_depth': 3}  0.806714  0.732852        0.966744    0.994911   0.781696   0.738328
+GT (4 lesions, count only)                                      LR {'C': 0.1}  0.731849  0.707581        0.966651    0.993639   0.701608   0.694354
+v08 auto (6 lesions, count+area)  HGB {'learning_rate': 0.03, 'max_depth': 2}  0.721467   0.66426        0.894172    0.831807   0.652907   0.645494
+v03 auto (4 lesions, count only)   HGB {'learning_rate': 0.1, 'max_depth': 2}  0.530338  0.480144        0.829047     0.79631   0.519732   0.485885
+Image AI (frozen E049)                                                  image  0.687307  0.624549        0.905458    0.910941   0.650382   0.587948
+GT6 test confusion (rows=true 0..4, cols=pred):
+ [[14  1  0  0  0]
+ [ 2 21  9  0  0]
+ [ 0  4 82  4  0]
+ [ 0  1 10 72 14]
+ [ 1  0  7 21 14]]
+GT (6 lesions, count+area) - AI: QWK +0.119 (+0.029~+0.202) | referable AUROC +0.061 (+0.020~+0.108)
+GT (6 lesions, count+area) - v08 auto (6 lesions, count+area): QWK +0.085 (-0.008~+0.179) | referable AUROC +0.073 (+0.036~+0.116)
+GT (4 lesions, count only) - v03 auto (4 lesions, count only): QWK +0.202 (+0.090~+0.305) | referable AUROC +0.138 (+0.081~+0.196)
+GT (6 lesions, count+area) - GT (4 lesions, count only): QWK +0.075 (+0.026~+0.128) | referable AUROC +0.000 (-0.023~+0.020)
+v08 auto (6 lesions, count+area) - AI: QWK +0.034 (-0.045~+0.112) | referable AUROC -0.011 (-0.054~+0.030)

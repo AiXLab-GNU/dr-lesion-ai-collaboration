@@ -1,0 +1,30 @@
+# E122 amendment 10 (decision 60_lesion_measurement_accuracy_threshold_amendment, 2026-12-07): fixed before computation.
+# Test images were already opened in amendment 9 (pre-specified exploratory, not independent confirmation).
+run_id: fgadr_measurement_accuracy_threshold_v10
+row_level_dir: work/e122_fgadr
+split: measurer_v08_split/fgadr_split.csv            # amendment-8/9 split: train 1290, validation 275, test 277
+ai: image_ai_finetune/predictions_{validation,test}_seed-{20261204,20261205,20261206}.csv   # 3-seed probability mean, fixed
+lesions: [microaneurysm, hemorrhage, hard_exudate, soft_exudate, irma, neovascularization]
+features: [count_per_million_fov, area_fraction_fov]   # log1p, area x 1e4 (amendment 9)
+degradation:
+  unit: image_lesion_cell                            # count and area replaced together
+  mixing_fraction: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  arms:
+    A_realistic: replace with v08 measurement of the same image (fgadr_measurer_v08_features.csv)
+    B_independent: replace with ground truth of a random other image in the same split
+  applied_to: [train, validation, test]
+  replicates: 30
+  seed: 20261207
+lesion_classifier:
+  candidates: {LR_C: [0.01, 0.1, 1, 10], HGB_learning_rate: [0.03, 0.1], HGB_max_depth: [2, 3, null], HGB_max_iter: 300}
+  selection: validation_qwk_argmax                   # refit per replicate
+combination: equal_probability_average
+accuracy_axis: {primary: mean_presence_cohen_kappa_6_lesions, secondary: mean_count_spearman_6_lesions}
+outcomes: {primary: delta_qwk_vs_ai, secondary: [delta_accuracy, ai_error_share_in_disagreement, fixed_minus_broken]}
+inference: {bootstrap: 2000, unit: test_image, ci: 0.95, statistic: replicate_mean}
+predictions:
+  Q1: spearman(mixing_fraction, mean_delta_qwk) < 0 in both arms
+  Q2: arm A endpoints reproduce amendment 9 (s=0 +0.081, s=1 -0.003) else implementation error
+  Q3: per arm, largest s with delta_qwk CI lower > 0 and its mean presence kappa (threshold, primary product)
+  Q4: at matched kappa 0.2-0.8 (linear interpolation), arm B delta_qwk >= arm A (descriptive)
+compute: CPU (tabular models only, no deep learning)

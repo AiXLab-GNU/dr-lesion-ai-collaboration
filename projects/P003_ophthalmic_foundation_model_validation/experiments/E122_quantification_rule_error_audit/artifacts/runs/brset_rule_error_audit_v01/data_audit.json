@@ -1,0 +1,52 @@
+{
+ "labels": 16266,
+ "patients": 8524,
+ "files_present": 16161,
+ "files_missing": 105,
+ "missing_listed_in_provider_sha256sums": 105,
+ "sha256_mismatch_or_error": 0,
+ "e049_manifest_images": 16189,
+ "e049_hash_errors": 0,
+ "exact_duplicates_with_e049": 0,
+ "dhash64_hamming_le4_reported_not_used": 11948,
+ "fingerprint32_max_corr": {
+  "median": 0.9687854051589966,
+  "max": 0.9945119619369507
+ },
+ "fingerprint128_top50_corr": {
+  "min": 0.980786144733429,
+  "max": 0.9889985918998718
+ },
+ "near_duplicates_with_e049": 0,
+ "near_duplicate_rule": "top-50 by 32px retinal-field correlation, re-compared at 128px, duplicate if >= 0.995",
+ "usable_images": 16161,
+ "usable_patients": 8502,
+ "patients_with_two_cameras": 10,
+ "split": {
+  "development": {
+   "images": 8078,
+   "patients": 4252,
+   "icdr": {
+    "0": 7534,
+    "1": 78,
+    "2": 225,
+    "3": 38,
+    "4": 203
+   },
+   "referable_icdr_ge2": 466
+  },
+  "confirmation": {
+   "images": 8083,
+   "patients": 4250,
+   "icdr": {
+    "0": 7548,
+    "1": 79,
+    "2": 224,
+    "3": 40,
+    "4": 192
+   },
+   "referable_icdr_ge2": 456
+  }
+ },
+ "split_manifest_sha256": "daaf5fbfa1e1d0c73181a885d2fbf94130b7c247665daf808a4306c1820429ab"
+}

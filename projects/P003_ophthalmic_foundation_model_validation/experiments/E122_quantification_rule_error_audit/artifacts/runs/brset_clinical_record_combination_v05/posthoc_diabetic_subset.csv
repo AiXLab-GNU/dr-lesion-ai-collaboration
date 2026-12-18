@@ -1,0 +1,7 @@
+run,metric,population,n_images,ai,combination,delta,ci_low,ci_high,changed
+brset_feature_combination_v04,accuracy,diabetic_only,1253,0.9329608938547486,0.8986432561851556,-0.03431763766959295,-0.04905123756326561,-0.020585499413692566,69
+brset_feature_combination_v04,balanced_accuracy,diabetic_only,1253,0.9068529791551374,0.9068529791551374,0.0,0.0,0.0,0
+brset_clinical_record_combination_v05,accuracy,diabetic_only,1253,0.9329608938547486,0.9345570630486831,0.0015961691939345712,-0.003962122355545492,0.007194244604316502,12
+brset_clinical_record_combination_v05,balanced_accuracy,diabetic_only,1253,0.9068529791551374,0.8879007563180225,-0.01895222283711495,-0.030879754512019582,-0.007553560718977519,64
+brset_clinical_record_only_combination_v05,accuracy,diabetic_only,1253,0.9329608938547486,0.9329608938547486,0.0,0.0,0.0,0
+brset_clinical_record_only_combination_v05,balanced_accuracy,diabetic_only,1253,0.9068529791551374,0.9068529791551374,0.0,0.0,0.0,0

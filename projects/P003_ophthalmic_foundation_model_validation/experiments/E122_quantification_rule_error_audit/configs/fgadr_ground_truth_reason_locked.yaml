@@ -1,0 +1,44 @@
+# E122 amendment 7 (decision 60_fgadr_ground_truth_lesion_reason_amendment, 2026-12-01): fixed before inference.
+run_id: fgadr_ground_truth_reason_v07
+fgadr_root: resources/datasets/public_dr/fgadr/seg_set     # central access link -> common-data FGADR/Seg-set
+labels_file: DR_Seg_Grading_Label.csv                      # no header: image, grade 0-4
+row_level_dir: work/e122_fgadr
+gt_masks:   # provider folder per lesion; a missing file = lesion absent
+  microaneurysm: Microaneurysms_Masks
+  hemorrhage: Hemohedge_Masks
+  hard_exudate: HardExudate_Masks
+  soft_exudate: SoftExudate_Masks
+  irma: IRMA_Masks
+  neovascularization: Neovascularization_Masks
+ai:
+  checkpoint_run: studies/diabetic_retinopathy/experiments/E049_sota_accuracy_first_dr_grading/artifacts/runs/sota_accuracy_first_dr_grading_v01
+  referable_threshold_from: brset_rule_error_audit_v02_recalibrated   # auditor_definitions_locked.json decision_thresholds.referable_icdr
+  any_dr_threshold: e049_cutpoint_0
+auto_v02:
+  auditor_run: brset_rule_error_audit_v02_recalibrated     # locked count thresholds and lesion sets
+  config: configs/brset_rule_error_audit_locked.yaml         # segmenter settings
+auto_v03:
+  auditor_run: brset_rule_error_audit_v03_measurement_enhanced
+  selection_run: brset_measurement_enhanced_v01              # measurement_selection_locked.json
+rules:
+  referable:
+    gt_full: [hemorrhage, hard_exudate, soft_exudate, irma, neovascularization]
+    gt_v02: [hemorrhage, hard_exudate]
+    gt_v03: [hemorrhage, hard_exudate, soft_exudate]
+  any_dr:
+    gt_full: [microaneurysm, hemorrhage, hard_exudate, soft_exudate, irma, neovascularization]
+    gt_v02: [microaneurysm, hemorrhage, hard_exudate]
+    gt_v03: [microaneurysm, hemorrhage, hard_exudate, soft_exudate]
+comparisons:   # [a, b]: validity(a) - validity(b), paired image bootstrap
+  - [gt_full, auto_v02]
+  - [gt_v02, auto_v02]
+  - [gt_full, gt_v02]
+  - [gt_full, auto_v03]
+  - [gt_v03, auto_v03]
+  - [gt_full, gt_v03]
+analysis:
+  bootstrap: 2000
+  cv_folds: 5
+  C: 1.0
+  phi_flag: 0.40
+  seed: 20261201

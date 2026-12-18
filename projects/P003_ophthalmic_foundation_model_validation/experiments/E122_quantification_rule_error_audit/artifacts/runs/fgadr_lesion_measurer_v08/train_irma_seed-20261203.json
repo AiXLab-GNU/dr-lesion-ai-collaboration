@@ -1,0 +1,12 @@
+{
+ "status": "VPHE_HED_STYLE_TRAINED_TEST_UNOPENED",
+ "checkpoint_sha256": "34ce6f6204bb6d535a18eabc37e6e768c7ff9221c5cfb24f39d8b3442c012201",
+ "history": "work/e122_fgadr/measurer_v08/irma/model_seed-20261203.history.json",
+ "final_train_loss": 0.42842107398821844,
+ "test_used_for_model_selection": false,
+ "target": "irma",
+ "seed": 20261203,
+ "minutes": 122.6,
+ "cuda_visible_devices": "6",
+ "gpu": "NVIDIA A100 80GB PCIe"
+}
